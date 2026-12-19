@@ -1,0 +1,9505 @@
+{
+ "version": 2,
+ "name": "四年级上册·语数英精选题库",
+ "author": "家庭自建",
+ "license": "CC BY-NC 4.0",
+ "description": "语文统编/数学人教/英语外研社三起，四年级上册，含常错题变形题",
+ "items": [
+  {
+   "type": "single",
+   "q": "“人声鼎沸”这个词形容的是？",
+   "a": [
+    "人声嘈杂，像水在锅里沸腾",
+    "水面非常平静",
+    "天气十分炎热"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_4ea39fe6-8d51-450b-b951-a640af0aa55a",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 3,
+   "q": "条形统计图中，各个直条的宽度必须相同。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "tip": "为了公平比较，直条宽度要一致。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_b154ce30-3f10-46ab-8c23-f17d01f21792",
+   "level": ""
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 2,
+   "q": "角的两条边画得越长，这个角就越大。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "tip": "角的大小与边的长短无关，只与张开程度有关。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_9acffd9e-5303-49d4-9725-5b0c3d2cca40",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "“均匀”的“均”读音是？",
+   "a": [
+    "jūn",
+    "jùn",
+    "yún"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_dc2d3b4e-1de8-43e1-960a-55e20f784aef",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "语文",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "古来征战几人回",
+    "古来征战几人回",
+    "葡萄美酒夜光杯",
+    "欲饮琵琶马上催"
+   ],
+   "k": 0,
+   "q": "“醉卧沙场君莫笑”的下一句是（ ）。",
+   "tip": "出自王翰《凉州词》。",
+   "id": "q_f315e2ac-a502-4e8a-af9c-a3dab51fc7e6",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "“她正在唱歌”用英语怎么说？",
+   "a": [
+    "She's singing.",
+    "She's sing.",
+    "She sings now."
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_4fc9bb2c-a1f6-47b1-bc38-0fec68153982",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "英语",
+   "difficulty": 2,
+   "q": "— Do you want some cake? — 想要时应回答（ ）。",
+   "a": [
+    "No, thanks.",
+    "Yes, please.",
+    "No, I don't.",
+    "Yes, I don't."
+   ],
+   "k": 1,
+   "tip": "接受用 Yes, please.。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_142e1333-e00b-456e-b75b-fa6ab562c06f",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "《爬山虎的脚》主要写了作者对爬山虎的什么进行了连续观察？",
+   "a": [
+    "脚的位置、样子和变化",
+    "生长的季节",
+    "叶子的颜色"
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_8e3a043d-e526-4fdb-9415-a8fef58af0d1",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“一道残阳铺水中”的下一句是？",
+   "a": [
+    "半江瑟瑟半江红",
+    "远近高低各不同",
+    "露似真珠月似弓"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_f9c6812e-bf96-4830-8b15-d48757e28f48",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "q": "总价 = 单价 ÷ 数量。",
+   "tip": "应该是单价×数量=总价。",
+   "id": "q_cfd1cc91-d069-4f44-9768-51c57f4cf960",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "— Thank you. — ____",
+   "a": [
+    "You're welcome.",
+    "Here you are.",
+    "Sorry."
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_b945da79-a0f1-4ed9-8de2-c60474bc3d61",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“庞大”的意思是（ ）。",
+   "a": [
+    "很高",
+    "非常大",
+    "很重"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_07e743c7-b17a-4641-81fa-d7f58015fb61",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《题西林壁》中“不识庐山真面目”的下一句是（ ）。",
+   "a": [
+    "横看成岭侧成峰",
+    "远近高低各不同",
+    "只缘身在此山中"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "苏轼《题西林壁》：不识庐山真面目，只缘身在此山中。",
+   "id": "q_8f82eb62-9937-46c6-a691-fa89f9c7f74c",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "单价、数量和总价之间的关系是：总价 = 单价 ÷ 数量。",
+   "k": 1,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "总价=单价×数量，单价=总价÷数量，数量=总价÷单价。",
+   "id": "q_4217b12e-5008-433c-8817-6a4035c8f8bb",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《爬天都峰》中，“我”和老爷爷互相（ ）。",
+   "a": [
+    "比赛爬山",
+    "帮忙拿东西",
+    "鼓励"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_86a3a8a2-f434-41ae-be5f-2a99a2c04452",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“打篮球”用英语怎么说？",
+   "a": [
+    "play basketball",
+    "play the basketball",
+    "play a basketball"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "球类运动前不加 the。",
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_d1d3b07d-8ecd-4953-a5d0-65f909e5303b",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "把一张圆形纸对折两次，得到的角是（ ）。",
+   "a": [
+    "直角",
+    "锐角",
+    "钝角"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "圆是 360°，对折两次把圆分成 4 份，每份 90°，是直角。",
+   "id": "q_6c7096fd-2253-4da2-baeb-7367d4a61c11",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "下面各角中，是钝角的是？",
+   "a": [
+    "90°",
+    "89°",
+    "100°"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_4dd5c239-341a-46d2-b373-086456f03c7d",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "— Are you going to do the high jump? — No, I'm ____.",
+   "a": [
+    "no",
+    "don't",
+    "not"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "Are you going to...? 的否定回答是 No, I'm not.",
+   "id": "q_a24caac6-9c4e-4145-afc8-c5317e82dd80",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "边长是 100 米的正方形土地，面积是 1 公顷。",
+   "k": 0,
+   "difficulty": 2,
+   "tip": "100×100=10000 平方米 = 1 公顷。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_caaf8770-d0c2-4181-9bbd-4232f8cccb50",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "sleep 的现在分词是？",
+   "a": [
+    "sleeping",
+    "sleeps",
+    "sleepping"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_e326c361-74b9-438b-a5b4-cbb46012bdde",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "240÷40 的商的末尾有（ ）个 0。",
+   "a": [
+    "0",
+    "1",
+    "2"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "240÷40 = 6，商的末尾没有 0。",
+   "id": "q_192e8264-6f55-4691-9c08-e3b277dedefa",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "经过两点只能画一条直线。",
+   "k": 0,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_683e9842-7dc6-4b20-a9da-3f9b2d5e6119",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "There ____ twelve boys on the bike.",
+   "a": [
+    "are",
+    "have",
+    "is"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_e2b0eeed-30ac-42d7-adc7-c063678af6ea",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "两条直线不相交就一定互相平行。",
+   "k": 1,
+   "difficulty": 3,
+   "tip": "必须强调“在同一平面内”，不在同一平面的两条直线可能既不相交也不平行。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_4c4ebb92-d4fa-4a51-bb51-8b4e2c40c4fc",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "There are two ____ on the farm.",
+   "a": [
+    "a sheep",
+    "sheep",
+    "sheeps"
+   ],
+   "k": 1,
+   "difficulty": 4,
+   "tip": "sheep 单复数同形，不加 s。",
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_e711d50d-c32f-4e9d-89ac-a3f2913ae81c",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "速度 × 时间 = ？",
+   "a": [
+    "总价",
+    "数量",
+    "路程"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_d042da70-4c51-4d88-ac7d-4ec93d5c591b",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“扎针”中“扎”的读音是（ ）。",
+   "a": [
+    "zhá",
+    "zā",
+    "zhā"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "扎针、扎根读 zhā；挣扎读 zhá；扎辫子读 zā。",
+   "id": "q_0093055c-e1cc-45da-a396-d5b3908406e0",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“不识庐山真面目，只缘身在此山中”告诉我们什么道理？",
+   "a": [
+    "庐山的风景很美",
+    "看问题要全面客观，不能只看局部",
+    "爬山非常辛苦"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_dc6b34ba-5990-41d9-b1e9-10ca4b3f272e",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "I'm going to ____ tomorrow.（去游泳）",
+   "a": [
+    "swim",
+    "swimming",
+    "swims"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "be going to 后面接动词原形。",
+   "id": "q_45d13757-91b4-46cf-a599-e1f712577e21",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "420 ÷ 60 = 7，那么 42 ÷ 6 = ？",
+   "a": [
+    "70",
+    "0.7",
+    "7"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_a1f832a7-13e8-4d99-939d-7b645b760e28",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "multiple",
+   "subject": "数学",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "三角形",
+    "平行四边形",
+    "长方形",
+    "正方形"
+   ],
+   "q": "下面哪些图形有4条边？（ ）",
+   "tip": "三角形只有3条边。",
+   "id": "q_bb9a4eca-8687-4276-8613-9e7b4a04ee1d",
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "Christmas 是哪个节日？",
+   "a": [
+    "圣诞节",
+    "感恩节",
+    "复活节"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_08bae5c5-5b72-494a-aa02-8c81ca2a6547",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "下面词语中，与“沸腾”意思相反的是？",
+   "a": [
+    "平静",
+    "喧闹",
+    "翻滚"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_c6d171c7-d3d7-4f61-9061-74c1c89d3df0",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "只有一组对边平行的四边形叫做（ ）。",
+   "a": [
+    "平行四边形",
+    "梯形",
+    "长方形"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_cc60ff7e-bcfd-411d-b9a4-d4e592e629a0",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《题西林壁》的作者是谁？",
+   "a": [
+    "卢钺",
+    "王安石",
+    "苏轼"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_cea1fd55-f4a0-43d6-85ed-d4fa90824b7f",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“热狗”的英语是？",
+   "a": [
+    "sandwich",
+    "hamburger",
+    "hot dog"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_34591ab6-0885-48c3-a903-79153b0da06b",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "There is a horse in this photo. 的意思是？",
+   "a": [
+    "这张照片里有一匹马",
+    "这是一匹马的照片",
+    "这匹马在照片上画着"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_852e449b-08fc-4989-9b18-f9e0bd7521f9",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "在有余数的除法里，被除数 = 除数 × 商 + （ ）。",
+   "a": [
+    "商",
+    "积",
+    "余数"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_5eda1a81-1d09-4647-8647-15284db314cc",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "《暮江吟》中“露似真珠月似弓”的“真珠”就是珍珠。",
+   "k": 0,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_1167720e-3b6f-4524-8d64-ffcb6ebff9d3",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "沏茶：洗水壶 1 分钟、接水 1 分钟、烧水 8 分钟、洗茶杯 2 分钟、找茶叶 1 分钟。合理安排最少需要（ ）分钟。",
+   "a": [
+    "13",
+    "8",
+    "10"
+   ],
+   "k": 2,
+   "difficulty": 4,
+   "tip": "洗水壶 1 + 接水 1 + 烧水 8（烧水时洗茶杯、找茶叶）= 10 分钟。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_0ab143f1-aa3e-4948-801c-d3808a3d6058",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“尝与诸小儿游”中“尝”的意思是（ ）。",
+   "a": [
+    "曾经",
+    "尝试",
+    "品尝"
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_a15540e3-b4a8-481f-a1b8-893f80f6ee43",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“米饭”的英语是（ ）。",
+   "a": [
+    "rice",
+    "race",
+    "ice"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "rice 是米饭，bread 是面包。",
+   "id": "q_9d68b8fb-1066-4542-88bd-2a7ff5f5e62e",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "喜欢足球的有 12 人，喜欢篮球的有 8 人，喜欢足球的比篮球多（ ）人。",
+   "a": [
+    "20",
+    "4",
+    "2"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_108cceec-5ede-4630-8d37-9c82d8f3afdf",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "multiple",
+   "q": "测量一个城市的占地面积，适合用哪些单位？",
+   "a": [
+    "平方千米",
+    "平方厘米",
+    "平方毫米",
+    "公顷"
+   ],
+   "correctIndices": [
+    0,
+    3
+   ],
+   "difficulty": 2,
+   "tip": "大面积土地用公顷和平方千米，小面积才用平方厘米、平方毫米。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_0e34dbc1-7dfb-45ce-897b-137c44cb2c95",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《雪梅》中“梅雪争春未肯降”的“降”意思是？",
+   "a": [
+    "服输",
+    "降温",
+    "落下"
+   ],
+   "k": 0,
+   "difficulty": 5,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_eb5b8f57-fdeb-440e-b945-6a8a94341b89",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "There are two ____ in the box.（玩具）",
+   "a": [
+    "toies",
+    "toys",
+    "toy"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "以元音字母+y 结尾直接加 s：toy → toys。",
+   "id": "q_dbe0b9e4-1fe1-41f0-967e-2cdb43daab7d",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "平行四边形具有不稳定性，容易变形。",
+   "k": 0,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "伸缩门、升降晾衣架都利用了这一特性。",
+   "id": "q_a99c2f30-fcc5-41e4-8e99-36da7e1be7c8",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "beautiful 的意思是（ ）。",
+   "a": [
+    "美丽的",
+    "丑陋的",
+    "高大的"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "beautiful 表示美丽的、漂亮的。",
+   "id": "q_dbcb0dfe-927c-46e3-a746-13c08535d746",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "q": "不相交的两条直线一定是平行线。",
+   "tip": "必须强调'在同一平面内'，否则可能是异面直线。",
+   "id": "q_b9cd270c-9fc4-478a-8eed-5897ca0ad4ed",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "photo 的意思是？",
+   "a": [
+    "照片",
+    "电影",
+    "图画"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_52bfd3f3-4ca1-459f-b5dd-c9b6ffa575f7",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "条形统计图能清楚地看出各种数量的多少。",
+   "k": 0,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_75cc5d77-f8b8-48aa-8e42-85c973ebeb26",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "ride a bike 的意思是？",
+   "a": [
+    "开汽车",
+    "坐公共汽车",
+    "骑自行车"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_ebec7b4c-5e43-48ae-b4f2-75aa93b36176",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "multiple",
+   "subject": "英语",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "making",
+    "running",
+    "swimming",
+    "takeing"
+   ],
+   "q": "下面哪些是现在分词形式？（ ）",
+   "tip": "take的现在分词是taking，去e加ing，不是takeing。",
+   "id": "q_f9586d94-867b-47fd-a889-69bab50352ea",
+   "correctIndices": [
+    0,
+    1,
+    2
+   ],
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "208 × 35 = ？",
+   "a": [
+    "728",
+    "7800",
+    "7280"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_3deb66bf-42b0-480f-905a-812be3973c95",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《西门豹治邺》中，西门豹破除迷信的办法是（ ）。",
+   "a": [
+    "请皇帝下命令",
+    "把巫婆和官绅头子投进漳河",
+    "讲道理说服百姓"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_fefbd982-8ad2-4ced-8328-98eb4c6521bf",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“梅须逊雪三分白”的下一句是？",
+   "a": [
+    "雪却输梅一段香",
+    "露似真珠月似弓",
+    "骚人阁笔费评章"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_bc44aaa2-f94c-4731-9e13-b2eb0d619024",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 4,
+   "level": "四年级上册",
+   "a": [
+    "8",
+    "12",
+    "6",
+    "4"
+   ],
+   "k": 2,
+   "q": "一只平底锅每次最多烙 2 张饼，每面要 2 分钟。烙 3 张饼最少需要（ ）分钟。",
+   "tip": "交替烙：正1正2(2)、正1反2(2)、反1反3(2)...共6分钟。",
+   "id": "q_69df7747-c152-4fa9-ac8c-5efaf4af4435",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "从一点引出 4 条射线，一共可以组成几个角？",
+   "a": [
+    "8 个",
+    "6 个",
+    "4 个"
+   ],
+   "k": 1,
+   "difficulty": 5,
+   "tip": "每两条射线组成一个角，共 3+2+1=6 个。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_1f34172c-0df2-4e39-a06d-c6077011a47e",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "梯形只有一组对边平行。",
+   "k": 0,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "只有一组对边平行的四边形叫梯形；两组都平行就成了平行四边形。",
+   "id": "q_1b29a3ea-f1dc-4d83-bf35-b4d9c62cc1d4",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "近似数是 5 万的数只有一个。",
+   "k": 1,
+   "difficulty": 4,
+   "tip": "49999 到 54999 之间很多数的近似数都是 5 万。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_fd2f8437-a2bb-4207-aeff-f399544acc85",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "烙饼时每次最多烙 2 张，每面 3 分钟。烙 3 张饼最少需要（ ）分钟。",
+   "a": [
+    "18",
+    "9",
+    "12"
+   ],
+   "k": 1,
+   "difficulty": 4,
+   "tip": "3 张饼共 6 个面，每次烙 2 面，需要 3 次，3 × 3 = 9 分钟。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_b4c3a1c4-a7b7-43d8-b016-a38e642aaedd",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "每套校服 120 元，买 35 套一共需要多少钱？",
+   "a": [
+    "420 元",
+    "4200 元",
+    "4020 元"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_fb593b92-9d2b-463b-bd9f-5b29fee66590",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《故事二则》包括《扁鹊治病》和（ ）。",
+   "a": [
+    "《精卫填海》",
+    "《王戎不取道旁李》",
+    "《纪昌学射》"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_38401c82-9c88-4039-949e-412d2549e888",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "英语",
+   "difficulty": 2,
+   "q": "现在进行时的结构是：be 动词 + 动词的现在分词（-ing）。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "tip": "be + doing 才是现在进行时。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_fd42d969-4d6d-450e-856f-4923d1f77d26",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "下列词语书写完全正确的一组是（ ）。",
+   "a": [
+    "提心吊胆、面如土色、无能力为",
+    "提心掉胆、面如土色、无能为力",
+    "提心吊胆、面如土色、无能为力"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_2481d833-3af4-4783-83c4-4a2f6ea37938",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“弹琴”的“弹”读音是？",
+   "a": [
+    "dàn",
+    "tǎn",
+    "tán"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_303a96ec-0768-4922-8cd3-c0aa355093ba",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "小丁 15 分钟走了 900 米，他每分钟走多少米？",
+   "a": [
+    "60 米",
+    "13500 米",
+    "600 米"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "tip": "900 ÷ 15 = 60。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_77466ace-d106-4eee-8a8c-22725b7e07a0",
+   "bank": "默认题库"
+  },
+  {
+   "type": "text",
+   "subject": "数学",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [],
+   "k": 0,
+   "answers": [
+    "不变"
+   ],
+   "q": "被除数和除数同时乘或除以相同的数（0除外），商（ ）。",
+   "tip": "这是商不变的规律。",
+   "id": "q_a03c6daa-ba0f-408e-ac0c-1028a915b0cd",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "text",
+   "q": "60000 平方米 = （  ）公顷。",
+   "answers": [
+    "6"
+   ],
+   "difficulty": 2,
+   "tip": "10000 平方米 = 1 公顷。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_706ee865-f12c-48f9-bc62-abd7a25b21a1",
+   "a": [],
+   "k": 0,
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "Are you going to run on sports day? 的意思是？",
+   "a": [
+    "运动会那天你打算跑步吗？",
+    "你每天都在跑步吗？",
+    "你运动会跑步了吗？"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_343019fd-8432-4ec1-9168-8b6ace8c1e5c",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“我不想要冰淇淋”用英语怎么说？",
+   "a": [
+    "I not want ice cream.",
+    "I doesn't want ice cream.",
+    "I don't want any ice cream."
+   ],
+   "k": 2,
+   "difficulty": 4,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "主语 I 的否定用 don't，否定句里用 any。",
+   "id": "q_ed35861c-94b1-42ba-8b30-2fb4e7d24f6e",
+   "bank": "默认题库"
+  },
+  {
+   "type": "text",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [],
+   "k": 0,
+   "answers": [
+    "10000"
+   ],
+   "q": "1 公顷 = （ ）平方米。",
+   "tip": "记住：1公顷=10000平方米。",
+   "id": "q_280fad52-bd6e-47fe-9218-768339c69655",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "四（1）班最喜欢的运动：足球 15 人、篮球 10 人、跳绳 8 人、乒乓球 7 人。一共统计了多少人？",
+   "a": [
+    "40",
+    "45",
+    "30"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "15 + 10 + 8 + 7 = 40。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_9128a2a1-15fe-4919-9736-144d5ccddc49",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "爬山虎的脚是什么样子的？",
+   "a": [
+    "圆圆的小球",
+    "枝状的六七根细丝，像蜗牛的触角",
+    "长长的根须"
+   ],
+   "k": 1,
+   "difficulty": 4,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_ce00ea73-c7e3-447b-84b0-7d6a6585846e",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“他跑得快”用英语怎么说？",
+   "a": [
+    "He can runs fast.",
+    "He can running fast.",
+    "He can run fast."
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "can 后面跟动词原形，can 没有人称变化。",
+   "id": "q_5f32093a-0d41-403a-8b9d-0538c9ec2140",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“霎时”的“霎”读音是？",
+   "a": [
+    "chà",
+    "shà",
+    "shā"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_6bb2b996-4aeb-4ddf-841a-7df2f8d9ccdc",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "语文",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "q": "《鹿柴》的作者是唐代诗人王维。",
+   "tip": "《鹿柴》是唐代王维的作品。",
+   "id": "q_44703352-254a-4435-9730-6fc44661d1f9",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "“风平浪静”的反义词是（ ）。",
+   "a": [
+    "水天一色",
+    "一路顺风",
+    "波涛汹涌"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "风平浪静形容平静，反义是波涛汹涌。",
+   "id": "q_d0aa1fa0-f52f-4ebf-91c2-eceb32fd0e56",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "小明早晨要听英语 10 分钟、刷牙 3 分钟、洗脸 2 分钟、吃早饭 10 分钟。听英语可以和（ ）同时进行。",
+   "a": [
+    "什么都不能同时进行",
+    "吃早饭",
+    "刷牙"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_4a453cd0-345c-4ef8-b60d-f08938fb1788",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "六千零四十万写作下面哪个数？",
+   "a": [
+    "64000000",
+    "60400000",
+    "6040000"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "千万位写 6，十万位写 4，其余数位补 0。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_f8fd0d22-ce31-4f9a-92c7-677e45904052",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "语文",
+   "difficulty": 3,
+   "q": "《出塞》是一首边塞诗。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "tip": "《出塞》写的是边塞战事，属边塞诗。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_cb622dfc-de55-46be-a43b-7b17d5b5df3d",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 3,
+   "q": "在条形统计图中，横轴通常表示（ ）。",
+   "a": [
+    "时间",
+    "数量的多少",
+    "统计的项目",
+    "温度"
+   ],
+   "k": 2,
+   "tip": "横轴表示统计的项目（类别），纵轴表示数量。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_9ab48bce-e1a0-42d0-8dec-175dff597da8",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "She can ____ very well.",
+   "a": [
+    "dancing",
+    "dances",
+    "dance"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_dbd07eeb-57a9-4d79-88a2-81a758fe5247",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《鹿柴》中“空山不见人”的下一句是？",
+   "a": [
+    "但闻人语响",
+    "复照青苔上",
+    "返景入深林"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "tip": "《鹿柴》：空山不见人，但闻人语响。",
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_ef62f443-f1e0-45db-a8f3-ba87ba7ba9b1",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "钟面上 3 时整，时针和分针所成的角是什么角？",
+   "a": [
+    "钝角",
+    "锐角",
+    "直角"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "tip": "3 时整两针正好相隔 3 大格，3×30° = 90°。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_87ca8482-fa1d-4b34-bd82-d0d718fc47ac",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“醉卧沙场君莫笑，古来征战几人回”出自（ ）。",
+   "a": [
+    "《从军行》",
+    "《凉州词》",
+    "《出塞》"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_45246053-b592-44b2-a9c0-d7e6c53d52dd",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“横看成岭侧成峰，远近高低各不同”写的是从不同角度看山，得到的印象？",
+   "a": [
+    "都一样",
+    "看不清",
+    "不一样"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_13822555-8aa3-45cb-b772-f25d55f5e2d1",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "用两个完全一样的梯形一定能拼成一个（ ）。",
+   "a": [
+    "三角形",
+    "平行四边形",
+    "正方形"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "tip": "把两个完全一样的梯形一正一反拼在一起，对边分别平行且相等。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_3b335352-6937-4ae0-84af-364bb06ed69e",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 2,
+   "q": "在同一平面内，两条直线的位置关系有（ ）。",
+   "a": [
+    "只有平行",
+    "平行、相交或垂直",
+    "平行或相交",
+    "只有相交"
+   ],
+   "k": 2,
+   "tip": "同一平面内两条直线要么平行要么相交（垂直是相交的特殊情况）。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_91195419-d850-452b-9cb5-7f69993e7450",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "Can you swim? 的肯定回答是？",
+   "a": [
+    "Yes, I can.",
+    "Yes, I am.",
+    "Yes, I do."
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_f0fd8d44-6138-4b95-9277-882a8c77815d",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "high jump 的意思是？",
+   "a": [
+    "跳远",
+    "跳高",
+    "举得很高"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_a00dfecf-a84c-4d33-bbf6-d13ca6886924",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "平行四边形的一个角是 65°，与它相邻的角是（ ）。",
+   "a": [
+    "65°",
+    "295°",
+    "115°"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "tip": "180° − 65° = 115°。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_c562c817-7098-4f7a-839c-8c83bb67a89e",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "dumpling 的意思是？",
+   "a": [
+    "饺子",
+    "面条",
+    "烙饼"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_54f265c7-da04-4a5a-89c6-ed9f52eeb3c0",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "— Can she jump high? — No, she ____.",
+   "a": [
+    "can",
+    "can't",
+    "doesn't"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "Can she...? 的否定回答是 No, she can't.",
+   "id": "q_923e4066-e2be-4ab0-9343-adc63586b22d",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "一条射线绕着它的端点旋转一周，形成的角是？",
+   "a": [
+    "直角",
+    "周角",
+    "平角"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_bdf8996b-62b0-4bd7-8a2d-9f275d79ae9c",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“桌子上有一本书和两支铅笔”用英语怎么说？",
+   "a": [
+    "There are a book and two pencils on the desk.",
+    "There have a book and two pencils on the desk.",
+    "There is a book and two pencils on the desk."
+   ],
+   "k": 2,
+   "difficulty": 4,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "There be 遵循就近原则，靠近 be 的是 a book，用 is。",
+   "id": "q_90a65f16-4cd4-4d36-92c3-e7ee8303b625",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "80 ÷ 20 = ？",
+   "a": [
+    "4",
+    "8",
+    "40"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_023994ac-1cab-41cf-9643-db1337052051",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "3000",
+    "300000",
+    "30000",
+    "30"
+   ],
+   "k": 2,
+   "q": "3 公顷 = （ ）平方米。",
+   "tip": "1公顷=10000平方米，3公顷=30000平方米。",
+   "id": "q_66734eaa-dca0-47bb-8444-ad1f835973eb",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "周恩来立下“为中华之崛起而读书”的志向，是因为他看到（ ）。",
+   "a": [
+    "自己成绩不好",
+    "家里很穷",
+    "中华不振，中国人受外国人欺侮"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_25b1bc7b-8eda-4aa7-8296-54a9c4b6f7a3",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 1,
+   "level": "四年级上册",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "q": "1 公顷 = 10000 平方米。",
+   "tip": "1公顷=10000平方米，是边长100米的正方形面积。",
+   "id": "q_a5e2c499-549b-461c-b86f-5d3db2b7c3f6",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 3,
+   "q": "被除数和除数同时减去 5，商不变。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "tip": "商不变规律是同时乘或除以相同的数（0除外），加减不行。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_feea085f-aa34-4fa2-9b6f-d860b8ae8324",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "“屹立”的“屹”读音是？",
+   "a": [
+    "yǐ",
+    "yì",
+    "qì"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_0134ef0d-4017-4b4e-b7ba-a55cb4a283de",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《繁星》的作者是谁？",
+   "a": [
+    "巴金",
+    "冰心",
+    "老舍"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_2902e1b1-6781-4b44-8652-346a7ec0fc14",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "一个数乘 10 后，比原来多 90，这个数是多少？",
+   "a": [
+    "100",
+    "9",
+    "10"
+   ],
+   "k": 2,
+   "difficulty": 5,
+   "tip": "10x − x = 9x = 90，所以 x = 10。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_808784d8-76e8-463e-b9f1-fc033c155e40",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "从平行四边形的一个顶点向对边可以画（ ）条高。",
+   "a": [
+    "1",
+    "无数",
+    "2"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "tip": "一个顶点有两条对边，各能画一条高，共 2 条。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_f77d67a7-d991-460d-a1f9-7228a3e072ab",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "We're going to visit Hainan. 的意思是？",
+   "a": [
+    "我们现在在海南",
+    "我们已经去了海南",
+    "我们打算去海南"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_b62bf055-c9a5-497c-87f3-2036d3d242cc",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "一个数乘 100 后，得到的数比原来多 396，这个数是（ ）。",
+   "a": [
+    "3",
+    "4",
+    "44"
+   ],
+   "k": 1,
+   "difficulty": 5,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "乘 100 后比原来多 99 倍，99 倍是 396，396÷99 = 4。",
+   "id": "q_c40ac14c-4769-43b1-baea-f9815db5826f",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "— How much is it? — ____ 5 yuan.",
+   "a": [
+    "It's",
+    "They're",
+    "I'm"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_79efdf71-664f-4d3d-9423-2e63215f27c1",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“图书馆在公园旁边”用英语怎么说？",
+   "a": [
+    "The library is in the park.",
+    "The library is next to the park.",
+    "The library is under the park."
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "next to 表示“紧挨着、在……旁边”，to 不能省略。",
+   "id": "q_7779db12-3ab3-4ec9-ad6b-7c500da984d2",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "三位数乘两位数，积可能是四位数，也可能是五位数。",
+   "k": 0,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_638074fa-8811-4e34-817c-b6abf004525b",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "角的大小与两条边画得长短有关。",
+   "k": 1,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "角的大小只与两条边张开的程度有关，与边画得长短无关。",
+   "id": "q_0c3ef3a3-56f0-4983-a153-03d3a23455d2",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "multiple",
+   "subject": "数学",
+   "difficulty": 4,
+   "level": "四年级上册",
+   "a": [
+    "48",
+    "77",
+    "230",
+    "105"
+   ],
+   "q": "下面哪些数是偶数？（ ）",
+   "tip": "能被2整除的数是偶数。",
+   "id": "q_097f4fd8-7680-4f96-9105-8579c552555e",
+   "correctIndices": [
+    0,
+    2
+   ],
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "win 的意思是？",
+   "a": [
+    "跑",
+    "跳",
+    "赢、获胜"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_6af3e6d4-16b6-43ac-be27-88a97ce69358",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "两条直线相交成直角，这两条直线互相（ ）。",
+   "a": [
+    "重合",
+    "平行",
+    "垂直"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_ecabc886-2293-4454-9d31-3b059cbe01b3",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "两组对边分别平行的四边形叫做（ ）。",
+   "a": [
+    "三角形",
+    "平行四边形",
+    "梯形"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_e5aa7a0e-2808-4d17-b54f-23d98cff2b67",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "以不发音的 e 结尾的动词变 ing 时，直接加 ing，如 dance → danceing。",
+   "k": 1,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "以不发音的 e 结尾要去 e 再加 ing：dance→dancing，make→making。",
+   "id": "q_5f62bcca-c0bf-4614-8eb9-3a947b5d45a5",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "把 6 亿改写成用“万”作单位的数是多少？",
+   "a": [
+    "60000 万",
+    "600000 万",
+    "6000 万"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_28b0ff0d-2f9d-4329-b5da-1e0e268158f0",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "经过一点可以画无数条直线。",
+   "k": 0,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_1dbcefc7-650d-4ee6-a830-246a09b70255",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "q": "在有余数的除法中，余数一定比除数小。",
+   "tip": "余数必须小于除数，这是基本规则。",
+   "id": "q_224e10fb-0b92-4aaa-956e-36488b9dc72a",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "text",
+   "q": "240 × 30 = （  ）",
+   "answers": [
+    "7200"
+   ],
+   "difficulty": 2,
+   "tip": "先算 24×3=72，再在末尾添两个 0。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_362dba90-d301-4351-9f8c-a1b852da6558",
+   "a": [],
+   "k": 0,
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 4,
+   "level": "四年级上册",
+   "a": [
+    "79999",
+    "89999",
+    "85000",
+    "84999"
+   ],
+   "k": 3,
+   "q": "一个数省略万位后面的尾数约是 8 万，这个数最大是（ ）。",
+   "tip": "四舍五入最大是84999。",
+   "id": "q_8575e698-3f7f-4ea0-8e7f-0e8ea21539b4",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "在除法里，余数一定比除数大。",
+   "k": 1,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "余数必须比除数小，否则说明还能继续除。",
+   "id": "q_8c005508-587c-4497-95a7-0a41ad8fbc5a",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《凉州词》的作者是（ ）。",
+   "a": [
+    "王翰",
+    "王维",
+    "王昌龄"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_b6c90f89-fcfd-49d2-b0ae-94e0ff9a41b7",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "一个因数不变，另一个因数扩大到原来的 10 倍，积也扩大到原来的 100 倍。",
+   "k": 1,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "一个因数不变时，积扩大的倍数与另一个因数扩大的倍数相同。",
+   "id": "q_e1e34d7c-8bc5-4596-bc89-1e852090117e",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "listen 的现在分词是（ ）。",
+   "a": [
+    "listennig",
+    "listening",
+    "listened"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "listen 直接加 ing。",
+   "id": "q_d29d8c3e-4f9c-4503-bc57-7734e2bb4764",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "“风平浪静”和“波涛汹涌”是一对反义词。",
+   "k": 0,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "一个形容平静，一个形容浪大，意思相反。",
+   "id": "q_f7ec20d3-3680-47c3-8b42-52d31757e3a5",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "bread 的意思是？",
+   "a": [
+    "饼干",
+    "米饭",
+    "面包"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_7f9c8f20-6d05-49c2-96f7-9550021ef999",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "— What are you doing, Sam? — I'm making a card. Sam 正在做什么？",
+   "a": [
+    "做卡片",
+    "看书",
+    "写字"
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "make a card 是做卡片，现在进行时表示正在做。",
+   "id": "q_4ecfbf04-b5b6-415a-91bd-f9d8b32985a7",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "英语",
+   "difficulty": 3,
+   "q": "“我可以进来吗？”用英语说（ ）。",
+   "a": [
+    "Can I comes in?",
+    "Am I come in?",
+    "Can I come in?",
+    "Can I coming in?"
+   ],
+   "k": 2,
+   "tip": "can后接动词原形come。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_1123a53d-7d86-4186-b854-11d935279959",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "《一只窝囊的大老虎》主要写的是（ ）。",
+   "a": [
+    "打老虎的经过",
+    "“我”演出前后的心理变化",
+    "看演出的情景"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_7f868c5c-acd6-48ab-b4b5-8f336a7d8374",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“鸡肉”的英语是（ ）。",
+   "a": [
+    "chick",
+    "chicken",
+    "cheese"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "chicken 指鸡肉，chick 是小鸡。",
+   "id": "q_8811a89c-b8c1-446b-a628-6cb039cafe8a",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "计算 306 × 25 时，用 25 十位上的 2 去乘 306，得到的是 612 个十。",
+   "k": 0,
+   "difficulty": 5,
+   "tip": "2 在十位上，2×306=612，表示 612 个十，即 6120。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_4019e726-c659-4b73-94ee-d25a0500fd77",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "3 人排队打水，分别需要 1 分钟、2 分钟、3 分钟。要让等候的总时间最短，应该（ ）。",
+   "a": [
+    "让需要时间短的人先打",
+    "让需要时间长的人先打",
+    "顺序无所谓"
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "tip": "用时短的先做，后面人等待的总时间最少。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_a2868d51-c718-4008-813e-6571168fb7f3",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 5,
+   "q": "一个数乘 10 后，比原来多 72，这个数是（ ）。",
+   "a": [
+    "72",
+    "80",
+    "7",
+    "8"
+   ],
+   "k": 3,
+   "tip": "设这个数为x，10x-x=72，9x=72，x=8。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_c7d8e048-342c-4f49-8a90-f4df88749cee",
+   "level": ""
+  },
+  {
+   "type": "text",
+   "subject": "语文",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [],
+   "k": 0,
+   "answers": [
+    "苏轼"
+   ],
+   "q": "《题西林壁》的作者是宋代诗人（ ）。",
+   "tip": "苏轼，号东坡居士。",
+   "id": "q_3fe7cef2-0445-4812-99cf-f0189133fae5",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "“犹如”的近义词是？",
+   "a": [
+    "如果",
+    "仍然",
+    "好像"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_c18fc0a1-9fc3-4efa-bf3b-14f4a25b9fd7",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "被除数和除数同时乘 10，商不变。",
+   "k": 0,
+   "difficulty": 3,
+   "tip": "这是商不变的规律。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_f05135f9-a33c-4c67-91c2-8ddeb6a50ac3",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "There are five ____ on the hill.",
+   "a": [
+    "sheep",
+    "sheeps",
+    "sheepes"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "sheep 的复数形式不变，仍是 sheep。",
+   "id": "q_2f1b5268-7d16-40db-a5a5-b8a280d0ba3b",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《秋晚的江上》的作者是谁？",
+   "a": [
+    "徐志摩",
+    "刘大白",
+    "冰心"
+   ],
+   "k": 1,
+   "difficulty": 4,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_431f764f-a527-4273-b6cd-e2f546a3fa5b",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "语文",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "郭沫若",
+    "徐志摩",
+    "艾青",
+    "刘大白的诗"
+   ],
+   "k": 3,
+   "q": "《秋晚的江上》的作者是（ ）。",
+   "tip": "《秋晚的江上》是刘大白写的诗。",
+   "id": "q_2d21ad30-5e0a-4185-9ea0-7300350da4a1",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 2,
+   "q": "只有一组对边平行的四边形是（ ）。",
+   "a": [
+    "正方形",
+    "平行四边形",
+    "梯形",
+    "长方形"
+   ],
+   "k": 2,
+   "tip": "梯形只有一组对边平行。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_527557ac-837d-47b4-ab15-4dd4218abef0",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "打扫卫生：扫地 8 分钟、拖地 6 分钟、擦桌子 3 分钟。必须先扫完才能拖，最少需要（ ）分钟。",
+   "a": [
+    "11",
+    "17",
+    "14"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "8 + 6 + 3 = 17 分钟。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_0d8f4f56-5565-422f-9821-61ad7cfb255e",
+   "bank": "默认题库"
+  },
+  {
+   "type": "text",
+   "q": "5 平方千米 = （  ）公顷。",
+   "answers": [
+    "500"
+   ],
+   "difficulty": 2,
+   "tip": "1 平方千米 = 100 公顷，5×100=500。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_48def299-0217-4acc-a9de-0b80114c6b89",
+   "a": [],
+   "k": 0,
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "write 的现在分词是？",
+   "a": [
+    "writing",
+    "writeing",
+    "writes"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_7ede41f0-00a1-46d8-8b71-397ea180da15",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“磕头”的“磕”读音是（ ）。",
+   "a": [
+    "kē",
+    "hé",
+    "kě"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_bbae2f1f-20d6-4461-95a1-ff43a6d51c9b",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "— Is he watching TV? — Yes, he ____.",
+   "a": [
+    "does",
+    "is",
+    "can"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "Is he...? 的肯定回答是 Yes, he is.",
+   "id": "q_c37aedc3-a6bc-43ec-8207-114246813907",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《走月亮》中，“我”和阿妈走月亮时看到的是哪里的景象？",
+   "a": [
+    "钱塘江边",
+    "云南苍山洱海边",
+    "北京城"
+   ],
+   "k": 1,
+   "difficulty": 5,
+   "tip": "课文写的是云南洱海边的乡村秋夜。",
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_bae8cb7d-cabf-4873-a49c-ce3030aada93",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "There is a cat under the desk. 的意思是（ ）。",
+   "a": [
+    "桌子上有一只猫。",
+    "桌子旁边有一只猫。",
+    "桌子下面有一只猫。"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "under 是在……下面。",
+   "id": "q_8bbbe87c-d16c-4a19-a406-fedc8341dfb2",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“风号浪吼”中“号”的读音是？",
+   "a": [
+    "hǎo",
+    "hào",
+    "háo"
+   ],
+   "k": 2,
+   "difficulty": 4,
+   "tip": "这里表示大声哭喊、呼啸，读 háo。",
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_713b0142-4d20-4e35-91dc-567a473d1d68",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 2,
+   "q": "7 公顷 = （ ）平方米。",
+   "a": [
+    "700000",
+    "7000",
+    "70000",
+    "70"
+   ],
+   "k": 2,
+   "tip": "1公顷=10000平方米，7公顷=70000平方米。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_d4083f22-0bd4-4d93-b8ce-69ec77e2b259",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "“稻穗”的“穗”读音是？",
+   "a": [
+    "shuì",
+    "huì",
+    "suì"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_c6544ab8-38ac-4d3a-9188-0cd99fd4acc5",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "条形统计图的直条宽度可以不一样。",
+   "k": 1,
+   "difficulty": 2,
+   "tip": "同一幅条形统计图中，直条的宽度必须相同。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_08bc1819-2b6b-4102-9650-050c84be8713",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "大于 90° 而小于 180° 的角叫锐角。",
+   "k": 1,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "锐角小于 90°，钝角大于 90° 且小于 180°。",
+   "id": "q_7ac51643-1606-4e86-84f3-990ab0533cf3",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《观潮》中“浪潮越来越近，犹如千万匹白色战马齐头并进”，把浪潮比作什么？",
+   "a": [
+    "白色城墙",
+    "白色战马",
+    "白色云朵"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_521b1460-9ffa-4bee-9004-9cad1b0fcda5",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "Sorry, you ____. 表示不同意对方的要求。",
+   "a": [
+    "don't",
+    "can",
+    "can't"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_27468ab8-d905-4411-943f-dbdd36ba9eea",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "两个数比较大小时，位数多的那个数一定大。",
+   "k": 0,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_197ff6b2-05b7-4a8a-94c9-6abdcaf32919",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "语文",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "夸张",
+    "设问",
+    "比喻",
+    "拟人"
+   ],
+   "k": 2,
+   "q": "“他的心像铅块一样沉重”用了什么修辞手法？（ ）",
+   "tip": "把心比作铅块，是比喻。",
+   "id": "q_98db0eec-40bb-4448-ab23-0382cb01b287",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "take 的现在分词是？",
+   "a": [
+    "takes",
+    "taking",
+    "takeing"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "以不发音的 e 结尾，去 e 加 ing。",
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_c1db6381-7070-450b-82e8-210cf2bbade1",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "run 的意思是？",
+   "a": [
+    "跳",
+    "游泳",
+    "跑"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_9ed9a943-b15e-4021-a765-760865fe41ed",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“我正在游泳”用英语怎么说？",
+   "a": [
+    "I'm swim.",
+    "I swim now.",
+    "I'm swimming."
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_312c084a-c16c-4cd5-ba79-0d83586bf777",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "They ____ playing football.",
+   "a": [
+    "is",
+    "are",
+    "am"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_a81be4ad-adc5-4e5a-b62f-3ba9c6741b00",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "《呼风唤雨的世纪》中，“呼风唤雨”在这里指人类能利用科学技术改变自然。",
+   "k": 0,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_df2b538c-0811-445c-964b-d292e0f65ec6",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "sweets 的意思是？",
+   "a": [
+    "糖果",
+    "蛋糕",
+    "甜水"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_b124f137-4922-4a76-8ae7-12c4f071a0b9",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《观潮》是按什么顺序写钱塘江大潮的？",
+   "a": [
+    "从远到近的地点",
+    "从早到晚的时间",
+    "潮来前、潮来时、潮头过后"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_0feca0f8-c19e-43a8-b430-69dba12e67b3",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《蝴蝶的家》中作者的心情主要是？",
+   "a": [
+    "想看蝴蝶",
+    "想捉蝴蝶",
+    "为蝴蝶躲雨着急"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_23773e45-da5d-412a-9ab5-f77ee69f5452",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "语文",
+   "difficulty": 2,
+   "q": "“笼罩”的近义词是（ ）。",
+   "a": [
+    "覆盖",
+    "揭开",
+    "分散",
+    "显露"
+   ],
+   "k": 0,
+   "tip": "笼罩与覆盖意思相近，都表示罩在上面。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_0886781e-07e6-4890-84c6-acba19539745",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "“明天”的英语是？",
+   "a": [
+    "today",
+    "tomorrow",
+    "yesterday"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_9b7b91a3-e7c9-4b6a-9f15-236ef761035b",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "q": "角的大小与两条边画的长短没有关系。",
+   "tip": "角的大小只与两边张开的程度有关，与边的长短无关。",
+   "id": "q_51c38165-a4df-4ff2-93cf-fdcfea5c5eb6",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "“一直往前走”用英语怎么说？",
+   "a": [
+    "Go straight on.",
+    "Go back.",
+    "Turn left."
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_1507bee2-33d9-4956-93ce-6d379c6fe785",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "平行四边形相邻两个角的度数和是（ ）。",
+   "a": [
+    "90°",
+    "360°",
+    "180°"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "tip": "平行四边形对角相等，相邻两角正好组成一个平角。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_7c5bc158-3fce-4c33-9e26-dc781e852f46",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "用四舍五入法试商时，除数 58 通常看作（ ）来试商。",
+   "a": [
+    "50",
+    "55",
+    "60"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_d8db41d1-ef1b-4d4a-b5a2-9cd4d95f695d",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "爬山虎的脚要是没触着墙，不几天就萎了。",
+   "k": 0,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_1d04dbe8-df9f-4ddf-a7ff-d9863b25f6b7",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "606000600 中，从左起第一个“6”表示什么？",
+   "a": [
+    "6 个千万",
+    "6 个亿",
+    "6 个百万"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "tip": "这个数是九位数，最高位是亿位。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_5a46576d-87a9-40f9-b806-0e697a506f19",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《精卫填海》中精卫鸟常衔什么去填东海？",
+   "a": [
+    "天上的云彩",
+    "西山之木石",
+    "东海的泥沙"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_e4c8acfe-3daf-466d-a39d-c588a53b2b6f",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《蟋蟀的住宅》的作者是谁？",
+   "a": [
+    "叶圣陶",
+    "法布尔",
+    "安徒生"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_f23c359c-cd7d-4c6a-ad5f-7717d16ab944",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "边长是 1 千米的正方形，面积是？",
+   "a": [
+    "1 平方千米",
+    "1000 平方米",
+    "1 公顷"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_a22bad46-70b4-4c02-a231-5fbc38608a3e",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "语文",
+   "difficulty": 2,
+   "q": "“月亮像小船一样弯弯的”用了什么修辞手法？（ ）",
+   "a": [
+    "比喻",
+    "拟人",
+    "夸张",
+    "排比"
+   ],
+   "k": 0,
+   "tip": "把月亮比作小船，是比喻。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_9d3acf1a-4024-415f-a109-328fed6bc68e",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "240 ÷ 40 = ？",
+   "a": [
+    "60",
+    "24",
+    "6"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_f9facf4f-13f7-4a53-aa88-b94bc33f0f10",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "最小的自然数是 1。",
+   "k": 1,
+   "difficulty": 2,
+   "tip": "自然数从 0 开始：0、1、2、3……所以最小的自然数是 0。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_9c9c83a6-24f7-4cc5-a043-68b13a5aee6e",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《延安，我把你追寻》中“追寻”的对象是（ ）。",
+   "a": [
+    "枣园的树",
+    "延河的水",
+    "延安精神"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_e516766a-1f39-46d8-8f1a-7130e5070c4b",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "一个数四舍五入到万位是 6 万，这个数最大是多少？",
+   "a": [
+    "59999",
+    "65000",
+    "64999"
+   ],
+   "k": 2,
+   "difficulty": 5,
+   "tip": "要能“舍”，千位最大是 4，所以最大是 64999。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_6540964a-af80-44b6-8945-36fb867efbac",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "语文",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "唐",
+    "明",
+    "元",
+    "宋"
+   ],
+   "k": 0,
+   "q": "《出塞》的作者是（ ）代诗人王昌龄。",
+   "tip": "王昌龄是唐代边塞诗人。",
+   "id": "q_ec3c18b1-98bb-4b31-8063-1c66b575810e",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "subject": "语文",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "不教胡马度阴山",
+    "不教胡马度阴山",
+    "秦时明月汉时关",
+    "万里长征人未还"
+   ],
+   "k": 0,
+   "q": "“但使龙城飞将在”的下一句是（ ）。",
+   "tip": "出自王昌龄《出塞》。",
+   "id": "q_4b467f48-8eb7-4257-85ee-3d0f1e334b2f",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "《题西林壁》写的是哪座山的景色？",
+   "a": [
+    "泰山",
+    "庐山",
+    "黄山"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_924b02bf-aefb-4cac-b95d-b81af0627783",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "q": "被除数和除数同时乘或除以相同的数（0除外），商不变。",
+   "tip": "这是商不变的规律，注意0除外。",
+   "id": "q_abbb5b8e-88e5-4c04-84c5-c58d84a96d15",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "“毫不可惜”中“毫”的意思是（ ）。",
+   "a": [
+    "毫毛",
+    "一点儿",
+    "毛笔"
+   ],
+   "k": 1,
+   "difficulty": 4,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "“毫”在这里表示一点儿，毫不可惜就是一点儿也不可惜。",
+   "id": "q_2474eea0-01aa-4038-a0fc-aff0c9cc09e0",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 2,
+   "q": "角的大小与两条边张开的程度有关。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "tip": "张开越大角越大，与边长无关。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_daf31a37-655f-4e77-a3ef-f0541bf18c15",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "“笼罩”的意思是？",
+   "a": [
+    "慢慢地散开",
+    "像笼子似的罩在上面",
+    "轻轻地吹过"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_89a03263-9d4c-4a17-b301-b72c0c5fdfe8",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "下面除法中，商是两位数的是（ ）。",
+   "a": [
+    "624 ÷ 96",
+    "624 ÷ 24",
+    "624 ÷ 78"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_b8e9749a-96d4-4e9d-b98f-9d35e2e77785",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "multiple",
+   "subject": "英语",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "chicken",
+    "bread",
+    "chair",
+    "rice"
+   ],
+   "q": "下面哪些是食物类单词？（ ）",
+   "tip": "chair是椅子，不是食物。",
+   "id": "q_9bb8a40a-0025-47f6-a61e-04af9d0400c1",
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "subject": "语文",
+   "difficulty": 3,
+   "q": "《鹿柴》这首诗描写的是热闹繁华的集市景象。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "tip": "《鹿柴》写的是空山幽静的景色。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_bf23ad90-898a-489d-af33-71dc077d7b83",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "Turn right. 的意思是？",
+   "a": [
+    "向左转",
+    "向右转",
+    "一直走"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_ac95c99a-e5c2-42c3-b05f-5a90d8109c8c",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "钟面上分针从 12 走到 3，转过的角度是？",
+   "a": [
+    "90°",
+    "30°",
+    "180°"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "tip": "分针走 1 大格是 30°，3 大格是 90°。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_6ac1ab63-e2c5-4dc0-9038-dd55b52ad31b",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "一个因数乘 3，另一个因数除以 3，积不变。",
+   "k": 0,
+   "difficulty": 4,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_77f41cd0-8a4e-4a13-9eb4-4849d385d1d0",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "在同一平面内，两条直线不平行就一定相交。",
+   "k": 0,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_32884301-f1a7-482c-a291-0b4956eea3af",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "测量土地的面积，可以用公顷作单位。",
+   "k": 0,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_e8dc8af1-e97e-4798-a5e8-387521b88469",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "biscuits 的意思是？",
+   "a": [
+    "饼干",
+    "糖果",
+    "面包"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_a30dd23b-bd6f-4c31-bbee-0f75a6823f99",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "煮饭 20 分钟、炒菜 15 分钟、洗菜 5 分钟。最合理安排，做完这些最少需要（ ）分钟。",
+   "a": [
+    "20",
+    "40",
+    "25"
+   ],
+   "k": 2,
+   "difficulty": 4,
+   "tip": "先洗菜 5 分钟，再煮饭 20 分钟，煮饭时炒菜，共 25 分钟。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_d538e75d-7ecf-480e-a35f-716b2bfef973",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "现在进行时的否定形式是在 be 动词后面加（ ）。",
+   "a": [
+    "not",
+    "no",
+    "don't"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "结构是 主语 + be + not + 动词 ing。",
+   "id": "q_c88adc9b-f0f1-4f99-a557-6dfec971438a",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "直线没有端点，可以向两端无限延伸。",
+   "k": 0,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_b544e5e2-1423-4d10-ab3f-b5263ad961a6",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "sports day 的意思是？",
+   "a": [
+    "运动会",
+    "体育课",
+    "运动场"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_963c6bba-5b5a-4c65-9b62-aa874f0fc5fe",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "jump far 的意思是？",
+   "a": [
+    "跳得远",
+    "跳得高",
+    "跑得快"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_fba18d7a-076a-4cb8-83c0-d305e345ffe7",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "直角的两条边互相垂直。",
+   "k": 0,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_80978a6b-4a19-4cbd-80a6-0d2b4ad7d7c8",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“它很旧”用英语怎么说？",
+   "a": [
+    "It's very new.",
+    "It's very old.",
+    "It's very tall."
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "old 是旧的，new 是新的。",
+   "id": "q_66386e2a-c2c3-4cef-b736-2a55e07c571d",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“慎重”的“慎”读音是？",
+   "a": [
+    "shèn",
+    "zhèn",
+    "shěn"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_3c9dd8b4-b134-468f-adbd-5df2084e5bd6",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《牛和鹅》中，“我”后来明白（ ）。",
+   "a": [
+    "鹅比牛厉害",
+    "不用怕牛，也不用怕鹅",
+    "牛比鹅厉害"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_29e240c1-9132-4eb0-80bb-a08cf3bcd5f4",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "950÷30 的余数是（ ）。",
+   "a": [
+    "20",
+    "2",
+    "50"
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "用商不变规律算 95÷3 = 31 余 2，余数要还原成 2×10 = 20。",
+   "id": "q_2744d6f4-808d-44c3-b304-ec1f4d82a79b",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "两点之间所有连线中，线段最短。",
+   "k": 0,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_26b2c73d-2f7e-4e82-adf8-c7569726fb5b",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《雪梅》中“骚人阁笔费评章”的“骚人”指的是？",
+   "a": [
+    "诗人",
+    "过路的人",
+    "卖花的人"
+   ],
+   "k": 0,
+   "difficulty": 5,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_f8d5257c-da42-498d-afd1-93121f279a4b",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“汤”的英语是（ ）。",
+   "a": [
+    "soap",
+    "salad",
+    "soup"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "soup 是汤，soap 是肥皂，别混。",
+   "id": "q_1facc517-db07-4ffb-a424-17cad80ecc02",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "一个数的最高位是亿位，这个数是十位数。",
+   "k": 1,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "亿位是第九位，最高位是亿位说明这个数是九位数。",
+   "id": "q_6f9ecf4f-dcdf-47e4-9fe9-74e2064c2156",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“我们打算坐火车去”用英语怎么说？",
+   "a": [
+    "We're going to go by train.",
+    "We're going to by train.",
+    "We're going by train go."
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "be going to 后面要有动词，by train 表示“乘火车”。",
+   "id": "q_606e60cb-da4e-428f-9c48-db19d51e08cd",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "在算式 5□3 ÷ 52 中，要使商是两位数，□ 里最小填（ ）。",
+   "a": [
+    "2",
+    "1",
+    "3"
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "tip": "5□3 ≥ 520，□ 最小填 2，523 ÷ 52 商是两位数。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_a964eb3d-d438-4a4d-ac71-c06d82eac3f0",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "英语",
+   "difficulty": 3,
+   "q": "“图书馆在公园旁边”用英语说是（ ）。",
+   "a": [
+    "The library is near to the park.",
+    "The library is next the park.",
+    "The library is next to the park.",
+    "The library is in the park."
+   ],
+   "k": 2,
+   "tip": "next to 表示'在...旁边'，中间要加to。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_9611e830-7e7b-47e1-8d80-1f49b3b2d75a",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "subject": "语文",
+   "difficulty": 3,
+   "q": "“殷勤”在句子中的意思是（ ）。",
+   "a": [
+    "热情周到",
+    "懒惰",
+    "犹豫",
+    "冷淡"
+   ],
+   "k": 0,
+   "tip": "殷勤指热情而周到。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_f7d5d865-a37f-4906-95c1-df422c7676db",
+   "level": ""
+  },
+  {
+   "type": "boolean",
+   "q": "统计图比统计表更直观，能一眼看出数量多少。",
+   "k": 0,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_ec40b389-71e3-4b7e-b106-ff4bb87138e1",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“我不会做饭”用英语怎么说？",
+   "a": [
+    "I can't cooking.",
+    "I don't can cook.",
+    "I can't cook."
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "can't = cannot，后面用动词原形 cook。",
+   "id": "q_9e82b03a-7a8f-456e-b4bc-2852f6cc7c8a",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“我可以进来吗？”用英语问是（ ）。",
+   "a": [
+    "Can I come on?",
+    "Do I come in?",
+    "Can I come in?"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "come in 是“进来”，请求许可用 Can I...?",
+   "id": "q_a77b188a-bb31-4c71-aa38-0b00bae3692e",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "下面各题中，商最大的是（ ）。",
+   "a": [
+    "900 ÷ 45",
+    "900 ÷ 30",
+    "900 ÷ 90"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "被除数相同，除数越小商越大。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_415ae17e-5b98-47b0-9402-6e838fc9511c",
+   "bank": "默认题库"
+  },
+  {
+   "type": "text",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [],
+   "k": 0,
+   "answers": [
+    "335"
+   ],
+   "q": "一个数除以 40，商是 8，余数是 15，这个数是（ ）。",
+   "tip": "40×8+15=335。",
+   "id": "q_92e655ca-5c33-4ac8-8eb5-b5f61014faa5",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "一本书 12 元，买 105 本一共需要多少钱？",
+   "a": [
+    "126 元",
+    "1170 元",
+    "1260 元"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "tip": "12 × 105 = 12 × 100 + 12 × 5 = 1260。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_aa0898a7-aef4-47a7-bd9b-477f26329bf2",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "There ____ some milk in the glass.",
+   "a": [
+    "are",
+    "is",
+    "be"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "milk 是不可数名词，There be 用 is。",
+   "id": "q_11762a8a-a18e-498b-95aa-fe5e083cf49c",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "Can I have some sweets? 的意思是？",
+   "a": [
+    "你有糖果吗？",
+    "我可以要一些糖果吗？",
+    "糖果好吃吗？"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_f6831240-224c-4703-a749-bfca8cfd3392",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "q": "被除数和除数同时加上相同的数，商不变。",
+   "tip": "商不变规律是乘或除以相同的数，不是加。",
+   "id": "q_563b7726-e1fc-4373-bcdd-103a5e9a5466",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "be going to 表示的意思是？",
+   "a": [
+    "正在做",
+    "打算、将要",
+    "已经完成"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_f780abfe-6b49-465e-8372-370cca0eed6a",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 4,
+   "q": "接水时，让用时短的人先接，能使大家等候的总时间最少。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "tip": "短时优先可减少后面人的等待累积。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_b9d15102-dfc1-4a8a-81cb-87dd912032f6",
+   "level": ""
+  },
+  {
+   "type": "boolean",
+   "q": "批注可以写在对内容的疑问处、体会深处，也可以写在对写法的评价处。",
+   "k": 0,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_5cb23234-fa76-4f30-b9c5-5d961df1cfde",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“人声鼎沸”的“鼎”读音是？",
+   "a": [
+    "dǐn",
+    "dǐng",
+    "tǐng"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_2a58068d-7df4-4afd-8f24-dc407a6fadf2",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "从直线外一点到这条直线所画的线段中，最短的是（ ）。",
+   "a": [
+    "任意一条线段",
+    "斜的线段",
+    "垂直线段"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "点到直线的所有线段中，垂直线段最短，它的长度叫做点到直线的距离。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_5b0035c3-0d18-499d-9a1f-df8aed3312cb",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "I'm going to run in the ____（运动会）.",
+   "a": [
+    "sports day",
+    "sport day",
+    "sports days"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "sports day 指运动会，是固定说法。",
+   "id": "q_ee9f0440-4022-4db6-a66b-ce0751bde46c",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "条形统计图中一格表示 5 人，4 格表示（ ）人。",
+   "a": [
+    "20",
+    "45",
+    "9"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_2053e323-4d52-474f-a992-94c3065fffde",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "两个人轮流报数，每次至少报 1 个数、最多报 2 个数，谁先报到 30 谁获胜。后报的人（ ）。",
+   "a": [
+    "有必胜策略：每轮都报到 3 的倍数",
+    "只能靠运气",
+    "必输"
+   ],
+   "k": 0,
+   "difficulty": 5,
+   "tip": "30 是 3 的倍数，后手每轮把两人报的个数凑成 3，就能报到 30。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_936ac7b0-2448-47be-987c-fd6ef3d01899",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“竞走取之”中“走”的意思是（ ）。",
+   "a": [
+    "离开",
+    "跑",
+    "行走"
+   ],
+   "k": 1,
+   "difficulty": 4,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_1cc3c6e5-cbf6-4213-aed9-67b5e4b3b9cf",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "8 平方千米 = 多少公顷？",
+   "a": [
+    "8000 公顷",
+    "800 公顷",
+    "80 公顷"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_aa719530-92be-4e15-866b-0ab8300be0c1",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "There is 后面接复数名词，There are 后面接单数名词。",
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "There is + 单数名词，There are + 复数名词。",
+   "id": "q_79e1a5d3-e73c-4213-bf18-003253e28e78",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "3120",
+    "3210",
+    "1230",
+    "3201"
+   ],
+   "k": 1,
+   "q": "用 0、1、2、3 组成的最大四位数是（ ）。",
+   "tip": "从高位到低位按大到小排列。",
+   "id": "q_5ade4163-de21-4c2c-a3d6-f45938909776",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "“我们有一个大家庭聚餐”用英语怎么说？",
+   "a": [
+    "We have a big family dinner.",
+    "We have a big family lunch.",
+    "We are a big family."
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_5216a8a8-bfc4-494f-abc2-9f6cad5f089a",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《盘古开天地》属于哪一类故事？",
+   "a": [
+    "童话",
+    "寓言",
+    "神话"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_806eda3c-df4a-4a69-9c3e-9a4a408f833b",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 3,
+   "q": "900 公顷 = （ ）平方千米。",
+   "a": [
+    "9000",
+    "0.9",
+    "9",
+    "90"
+   ],
+   "k": 2,
+   "tip": "100公顷=1平方千米，900公顷=9平方千米。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_05159a9f-bfd3-455a-97b1-d594ee32bd46",
+   "level": ""
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些图形是特殊的平行四边形？",
+   "a": [
+    "长方形",
+    "正方形",
+    "梯形",
+    "菱形"
+   ],
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "difficulty": 4,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "长方形、正方形、菱形都是两组对边分别平行的四边形；梯形只有一组对边平行。",
+   "id": "q_4b509c2e-6d7e-415b-837d-ab04ffdb4282",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“我想要一些牛奶”用英语怎么说？",
+   "a": [
+    "I want some milk.",
+    "I like milk.",
+    "I have milk."
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_6339de1f-533b-4922-964a-da952172dd0a",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "蟋蟀用身体的哪些部位来建造住宅？",
+   "a": [
+    "触角和头",
+    "前足、后足、钳子和强有力的后腿",
+    "嘴巴和翅膀"
+   ],
+   "k": 1,
+   "difficulty": 5,
+   "tip": "课文写它用前足扒土，用钳子搬土块，用后足踏地，用后腿推土。",
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_c7a47bb2-e500-41ac-90b8-2ea42048fc09",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "语文",
+   "difficulty": 4,
+   "q": "《鹿柴》的作者是（ ）。",
+   "a": [
+    "李白",
+    "王维",
+    "杜甫",
+    "苏轼"
+   ],
+   "k": 1,
+   "tip": "《鹿柴》是唐代诗人王维的作品。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_9b402ecc-bf94-48a9-aad4-14af35d82167",
+   "level": ""
+  },
+  {
+   "type": "boolean",
+   "subject": "英语",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "q": "can 后面的动词要用原形。",
+   "tip": "情态动词can后接动词原形，如can swim。",
+   "id": "q_45d00a05-ac1f-4bdd-9194-8e99f38189ab",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "dance 的现在分词是？",
+   "a": [
+    "danceing",
+    "dances",
+    "dancing"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_abdc1409-ce9d-45b5-b2d9-e9ab2f463be4",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《陀螺》的作者是（ ）。",
+   "a": [
+    "高洪波",
+    "叶圣陶",
+    "冰心"
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_77764ab6-f928-44da-9561-655ee74f77e0",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "1 平方千米 = 100000 平方米。",
+   "k": 1,
+   "difficulty": 2,
+   "tip": "1 千米=1000 米，1000×1000=1000000 平方米。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_72cfd303-288a-405c-ab19-c1df7747c276",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“圣诞快乐”和“新年快乐”分别是（ ）。",
+   "a": [
+    "Happy Christmas! / Merry New Year!",
+    "Merry Christmas! / Happy New Year!",
+    "Merry New Year! / Happy Christmas!"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_946dde6d-81f0-408a-ab9d-646847d20340",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "下面算式中，积最大的是？",
+   "a": [
+    "100 × 10",
+    "999 × 99",
+    "500 × 50"
+   ],
+   "k": 1,
+   "difficulty": 4,
+   "tip": "999×99=98901。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_1cf750ad-d16a-4d37-9bf1-172a3b3917b0",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "英语",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "不客气",
+    "谢谢",
+    "对不起",
+    "再见"
+   ],
+   "k": 0,
+   "q": "别人说 Thank you 时，你可以回应 So much for your ____!（不用谢）",
+   "tip": "So much for your... 是'不用谢'的一种口语回应。",
+   "id": "q_3445c024-584e-4043-854a-eb5addcd07e9",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "1",
+    "2",
+    "180",
+    "4"
+   ],
+   "k": 1,
+   "q": "1 平角 = （ ）直角。",
+   "tip": "平角180°，直角90°。",
+   "id": "q_c976c796-0c23-4135-be08-bda8d57e4970",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "回答 Do you want some...? 时，想要就说 No, thanks.",
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "想要说 Yes, please.，不想要说 No, thanks.",
+   "id": "q_d8b59689-4c5a-42c9-891b-a1e4e60b1eb7",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "902 ÷ 41 = ？",
+   "a": [
+    "22",
+    "23",
+    "21"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "tip": "41 × 22 = 902。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_635819b5-4e7c-4f37-ae1b-115753280950",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《夏日绝句》的作者是（ ）。",
+   "a": [
+    "李白",
+    "李清照",
+    "杜甫"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_ee29d2e8-f16b-4738-a591-8c3fb9021135",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "multiple",
+   "subject": "英语",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "She is reading.",
+    "I am writing.",
+    "He reading.",
+    "They are playing."
+   ],
+   "q": "下面哪些句子是完整的现在进行时？（ ）",
+   "tip": "现在进行时必须有be动词+动词ing。",
+   "id": "q_8cc864d9-0b96-4dd2-9b06-a15817b2604f",
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "How much is it? 的意思是？",
+   "a": [
+    "多少个？",
+    "多少钱？",
+    "多大了？"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_d4549da2-4f0d-4d4d-ae16-e8dd011d7d3a",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "multiple",
+   "subject": "语文",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "花",
+    "的",
+    "闷",
+    "模"
+   ],
+   "q": "下面哪些字是多音字？（ ）",
+   "tip": "模(mó/mú)、闷(mēn/mèn)、的(de/dí/dì)都是多音字。",
+   "id": "q_879463ee-503e-44cc-970d-f383af8931a3",
+   "correctIndices": [
+    1,
+    2,
+    3
+   ],
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "run 的现在分词是？",
+   "a": [
+    "running",
+    "runing",
+    "runs"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "重读闭音节末尾只有一个辅音字母，双写再加 ing。",
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_6fbf36be-b31f-41c8-a3ca-ca228bbdd41c",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "I ____ swim, but I can't dance.",
+   "a": [
+    "can",
+    "can't",
+    "am"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "but 表转折，前半句是肯定，用 can。",
+   "id": "q_92e8742b-8545-410d-bf6b-eae7e6a640a7",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“若有所思”的意思是（ ）。",
+   "a": [
+    "十分失望",
+    "非常疲惫",
+    "好像在思考着什么"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_3cf26a4c-182c-49f1-8e4a-658d8084e0d0",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 3,
+   "q": "长方形和正方形都是特殊的平行四边形。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "tip": "它们都有两组对边平行，属于特殊的平行四边形。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_cf527e00-9d7b-43c2-945d-95a5228af957",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "三位数除以两位数，商可能是（ ）。",
+   "a": [
+    "只能是两位数",
+    "一位数或两位数",
+    "只能是三位数"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_11e02d83-9e23-49cd-bb29-ffbb2a7d5fd7",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 4,
+   "q": "烙饼时，只要锅里每次都放满2张饼，用的时间就一定最少。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "tip": "充分利用锅的空间（每次烙2面）才能最省时。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_5b325453-9a6a-4e92-8bbb-f58d6d43c763",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "由 8 个千万、5 个十万、3 个千组成的数是？",
+   "a": [
+    "8503000",
+    "8053000",
+    "80503000"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "tip": "千万位 8、十万位 5、千位 3，其余数位补 0。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_9789a33f-5fb2-41d4-bed3-cd76f98d1f65",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "英语",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "watching",
+    "watches",
+    "watched",
+    "watch"
+   ],
+   "k": 0,
+   "q": "He is ____ TV now.",
+   "tip": "现在进行时用be+ing。",
+   "id": "q_c783909d-ae7f-49ee-a5ab-6bfef8994b00",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "subject": "英语",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "I'm like soup.",
+    "I would soup.",
+    "I like soup.",
+    "I'd like some soup."
+   ],
+   "k": 3,
+   "q": "— What would you like? — ____",
+   "tip": "I'd like=I would like，表示想要。",
+   "id": "q_76e5fc51-ef4d-477f-bced-9173e9203c16",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "《盘古开天地》中，盘古的双眼变成了什么？",
+   "a": [
+    "花草树木",
+    "太阳和月亮",
+    "江河"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_87bdf53f-a533-4f78-af29-c12346c9b8e8",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“生当作人杰，死亦为鬼雄”赞美的人物是（ ）。",
+   "a": [
+    "荆轲",
+    "项羽",
+    "刘邦"
+   ],
+   "k": 1,
+   "difficulty": 4,
+   "tip": "后两句是“至今思项羽，不肯过江东”。",
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_e458f6ab-00dd-49dd-9998-804fd5d53400",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "梯形只有一条高。",
+   "k": 1,
+   "difficulty": 2,
+   "tip": "梯形上下底之间可以画无数条高。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_1c481882-d507-4f31-9421-049acc30c321",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 5,
+   "q": "一个数乘 10 后，比原来多 45，这个数是（ ）。",
+   "a": [
+    "50",
+    "4",
+    "5",
+    "45"
+   ],
+   "k": 2,
+   "tip": "9x=45，x=5。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_fdebfaaf-f830-4c82-86e1-3f288ad49039",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 3,
+   "q": "与 720÷90 的商相同的算式是（ ）。",
+   "a": [
+    "720÷9",
+    "720÷900",
+    "72÷90",
+    "72÷9"
+   ],
+   "k": 3,
+   "tip": "同时除以10，商都是8。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_050a7972-7f2e-49a5-8d70-73f2f9cb7e19",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "《陀螺》中“我”的小陀螺战胜大陀螺，主要靠（ ）。",
+   "a": [
+    "小陀螺转得稳、质量好",
+    "对手故意让的",
+    "大陀螺突然坏了"
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_a1403675-669d-40d0-a4cb-62ec2176aece",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "下面词语中，与“奇观”意思最接近的是？",
+   "a": [
+    "平常",
+    "奇怪",
+    "壮观"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_e93d2a57-ff16-4df5-8fd6-c52ca053fb3d",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "用放大镜看一个角，角会变大。",
+   "k": 1,
+   "difficulty": 4,
+   "tip": "放大镜只把边变长，角的大小不变。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_01d0137b-a61c-4ae1-bb27-60f92dedf55a",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "We eat ____ at Spring Festival.（饺子）",
+   "a": [
+    "rice",
+    "cakes",
+    "dumplings"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_3451676b-1264-4a14-99d2-9e90d0790d77",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "甲每小时行 60 千米，乙每小时行 40 千米，两地相距 300 千米，两人同时相向而行，几小时相遇？",
+   "a": [
+    "5 小时",
+    "2 小时",
+    "3 小时"
+   ],
+   "k": 2,
+   "difficulty": 5,
+   "tip": "速度和是 100 千米/时，300÷100=3。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_b8154789-ffd7-4b79-ac0a-e0e8ab4cccef",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "用条形统计图表示数据时，直条越长表示的数量（ ）。",
+   "a": [
+    "不变",
+    "越少",
+    "越多"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_a322c923-121e-44c8-a564-0729967ab71d",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "480 × 20 = ？",
+   "a": [
+    "960",
+    "96000",
+    "9600"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "先算 48×2=96，再添两个 0。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_8a926d81-c80b-4209-99a7-6772414d4f99",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 2,
+   "q": "数量 = 总价 ÷ 单价。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "tip": "总价÷单价=数量。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_ef23b629-2cf7-4f93-b8b6-4ba4a3cd0388",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 3,
+   "q": "与 480÷60 的商相同的算式是（ ）。",
+   "a": [
+    "48÷60",
+    "480÷6",
+    "480÷600",
+    "48÷6"
+   ],
+   "k": 3,
+   "tip": "被除数和除数同时除以10，商都是8。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_d9463c1e-40ca-4ed4-8aeb-deeafa602fdc",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "用一副三角尺可以拼出下面哪个角？",
+   "a": [
+    "75°",
+    "100°",
+    "130°"
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "tip": "30° + 45° = 75°。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_1f22c25a-013b-4526-ae09-556dd4583f9a",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 5,
+   "q": "三人接水分别要 3、5、7 分钟，按从短到长排队，等候时间总和是（ ）分钟。",
+   "a": [
+    "21",
+    "30",
+    "15",
+    "26"
+   ],
+   "k": 3,
+   "tip": "3+(3+5)+(3+5+7)=26分钟。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_e86d9be7-7cc8-469a-bb5d-a02551d94eb8",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "平行四边形和梯形的共同点是（ ）。",
+   "a": [
+    "都是轴对称图形",
+    "都是四边形",
+    "都只有一组对边平行"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_acbd86e2-14e2-4f40-ad83-6cb5a6f8f979",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“钱塘江大潮，自古以来被称为天下奇观。”句中“奇观”的意思是？",
+   "a": [
+    "奇怪的事情",
+    "罕见的天气",
+    "雄伟壮丽的景象"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_0cc7801f-8965-4180-9ac0-7b46b6e54075",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“殷勤”的意思是（ ）。",
+   "a": [
+    "非常勤劳",
+    "很有礼貌",
+    "热情而周到"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_12b8f45a-d789-46ca-a73e-12b82534e103",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "1",
+    "2",
+    "360",
+    "4"
+   ],
+   "k": 1,
+   "q": "1 周角 = （ ）平角。",
+   "tip": "周角360°，平角180°，1周角=2平角。",
+   "id": "q_5c8ba1a8-7349-4e91-a2c1-7c4201ba7e25",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "亿位左边一位是十亿位，右边一位是千万位。",
+   "k": 0,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_ef309fde-712f-413a-88eb-b0b055e12306",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“霎时”的意思是？",
+   "a": [
+    "形容时间很长",
+    "形容时间极短",
+    "形容天气变化"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_de2cca8d-b810-4cba-8b96-671f85fb1321",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "语文",
+   "difficulty": 3,
+   "q": "“小鸟在枝头唱歌”用了什么修辞手法？（ ）",
+   "a": [
+    "比喻",
+    "夸张",
+    "拟人",
+    "排比"
+   ],
+   "k": 2,
+   "tip": "把小鸟当作人来写（唱歌），是拟人。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_1e00e173-a4fd-4a84-b453-7dc2d92917da",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "钟面上 6 时整，时针和分针所成的角是？",
+   "a": [
+    "平角",
+    "直角",
+    "周角"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "tip": "两针成一条直线，是 180°。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_88728514-cc60-4123-bba3-4c7375eb2d38",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "要清楚地看出各种数量的多少，最好选用（ ）。",
+   "a": [
+    "条形统计图",
+    "折线统计图",
+    "扇形统计图"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "条形看数量多少，折线看变化趋势，扇形看部分与整体的关系。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_b1444790-3508-44ea-8dc1-5a4d08d95954",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "1 平方千米 = 1000 公顷。",
+   "k": 1,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "1 平方千米=1000000 平方米，1 公顷=10000 平方米，所以是 100 公顷。",
+   "id": "q_8ecd9d38-2e47-4553-b538-a63520d50cfc",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "英语",
+   "difficulty": 4,
+   "q": "There be 句型中，be 动词的形式要和后面最近的名词保持一致。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "tip": "这叫就近原则。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_5719ede4-c723-4112-9340-a956a689e1e2",
+   "level": ""
+  },
+  {
+   "type": "boolean",
+   "q": "爬山虎的脚长在叶子的尖端。",
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "爬山虎的脚长在茎上长叶柄的地方，反面伸出六七根细丝。",
+   "id": "q_9cfd4530-0cb4-4f46-b1ad-cf40e523489e",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“奔流不息”中“息”的意思是（ ）。",
+   "a": [
+    "停止",
+    "休息",
+    "呼吸"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "“息”在这里是停止，奔流不息指水流不停。",
+   "id": "q_2f05e7bc-ddbf-403f-bc0f-6ca1bc3e3bf4",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "old 的反义词是？",
+   "a": [
+    "big",
+    "long",
+    "new"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_e1e6a7b4-c718-4dc4-b76f-21e95bb4c64e",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "两个因数都扩大到原来的 10 倍，积就扩大到原来的 100 倍。",
+   "k": 0,
+   "difficulty": 4,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_124117cf-34d2-48a1-a593-d324a137520e",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "720 ÷ 80 = ？",
+   "a": [
+    "8",
+    "9",
+    "90"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_35c96af8-67bb-4589-955b-9e30a28ed92a",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "下面各组直线中，互相垂直的是（ ）。",
+   "a": [
+    "两条直线不相交",
+    "两条直线平行",
+    "两条直线相交成 90°"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_f7d3e2d6-a318-4836-aed4-dc314e401c61",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“秦时明月汉时关，万里长征人未还”出自（ ）。",
+   "a": [
+    "《夏日绝句》",
+    "《凉州词》",
+    "《出塞》"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_4b75db8f-292b-4756-8a4b-760e31eed2c2",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“难道我们不应该珍惜时间吗？”这句话是（ ）。",
+   "a": [
+    "反问句",
+    "疑问句",
+    "陈述句"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "用疑问的形式表达肯定的意思，不需要回答，是反问句。",
+   "id": "q_67b27569-6b38-4eef-a0d1-12ed88863aef",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“讳疾忌医”这个成语出自（ ）。",
+   "a": [
+    "《扁鹊治病》",
+    "《西门豹治邺》",
+    "《纪昌学射》"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_ae3b1068-b411-4305-8d66-091089ac0291",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "What do you want? 的意思是（ ）。",
+   "a": [
+    "你在做什么？",
+    "你想要什么？",
+    "你要去哪里？"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "want 是想要，What do you want 问对方要什么。",
+   "id": "q_550bec0b-853b-49b1-9239-77e734bdabe9",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "某班三组植树 12 棵、18 棵、25 棵，用条形统计图表示，若 1 格表示 5 棵，最高的直条要画（ ）格。",
+   "a": [
+    "4",
+    "5",
+    "6"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "25÷5 = 5，所以最高的直条画 5 格。",
+   "id": "q_169af736-db70-4a52-98e0-3f6fa5e42240",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "计算 295÷42 时，把 42 看作 40 试商，初商是（ ）。",
+   "a": [
+    "6",
+    "8",
+    "7"
+   ],
+   "k": 2,
+   "difficulty": 4,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "295÷40 想 40×7 = 280 接近 295，初商试 7。",
+   "id": "q_a6d278dd-4d02-4184-9a87-af74239a707d",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“堤岸”的“堤”读音是？",
+   "a": [
+    "dǐ",
+    "tí",
+    "dī"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_a535177c-8d09-4a13-90a6-5fcee11596fd",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "英语",
+   "difficulty": 3,
+   "q": "swim 的现在分词是（ ）。",
+   "a": [
+    "swimeing",
+    "swimming",
+    "swimed",
+    "swiming"
+   ],
+   "k": 1,
+   "tip": "双写m加ing：swimming。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_a51b4faa-2baf-46d7-82f3-2e1e34528a62",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "1 公顷和 1 平方千米相比，哪个大？",
+   "a": [
+    "1 平方千米大",
+    "一样大",
+    "1 公顷大"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_4669937b-0638-4ce3-bf8e-c9482724a58d",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "语文",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "杜甫",
+    "李白",
+    "白居易",
+    "王维"
+   ],
+   "k": 2,
+   "q": "《暮江吟》的作者是（ ）。",
+   "tip": "《暮江吟》是唐代白居易的作品。",
+   "id": "q_0a3d1302-6380-4bc7-8bc6-6c49b02d07b2",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 4,
+   "q": "一只锅每次最多煎 2 个鸡蛋，每面 2 分钟。煎 3 个鸡蛋最少要（ ）分钟。",
+   "a": [
+    "6",
+    "8",
+    "12",
+    "4"
+   ],
+   "k": 0,
+   "tip": "类似烙饼：3个蛋6个面，每次煎2面，共6分钟。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_be468b58-64fe-4ddf-8fbe-0b95aa8d3779",
+   "level": ""
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 3,
+   "q": "被除数和除数同时除以 10，商不变。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "tip": "同时除以相同的数（0除外），商不变。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_445716fe-03fa-42a3-974a-d07e20fdadfb",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "《夜间飞行的秘密》中，蝙蝠在夜里飞行靠的是什么？",
+   "a": [
+    "超声波",
+    "嗅觉",
+    "眼睛"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_8465e41d-3eed-4f58-bcf9-4192aeee003f",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "英语",
+   "difficulty": 2,
+   "q": "别人问 Do you want some juice? 你想要时应该说 No, thanks.",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "tip": "想要应说 Yes, please.；No, thanks. 是不想要。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_b5d301d7-f07c-4263-8c5d-a3ffc1e73c3a",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 5,
+   "level": "四年级上册",
+   "a": [
+    "12",
+    "18",
+    "30",
+    "15"
+   ],
+   "k": 3,
+   "q": "妈妈烙饼，每次最多烙 2 张，每面 3 分钟。烙 5 张饼最少需要（ ）分钟。",
+   "tip": "5张饼10个面，每次烙2面，至少5次×3=15分钟。",
+   "id": "q_44e0eace-fbd3-4030-a70d-eb96b8052d0f",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "read 的现在分词是？",
+   "a": [
+    "reading",
+    "reads",
+    "readding"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_c27a736d-14d9-494e-b3ee-9b125b84f310",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "下面句子没有语病的是（ ）。",
+   "a": [
+    "我把作业做完了和检查了。",
+    "我们要养成认真读书的好习惯。",
+    "通过这次活动，使我明白了道理。"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "第一句搭配正确；第二句“和”连接不当，第三句“通过……使”缺主语，第四句“穿”不能和“帽子”搭配。",
+   "id": "q_f54aa609-36e0-4442-be3b-fc319fa88406",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "What are you doing? 的意思是？",
+   "a": [
+    "你要去哪里？",
+    "你在做什么？",
+    "你叫什么名字？"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_f3f6e4c5-e386-4a68-94ba-a498a5f6b632",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "用 0、0、5、8、9 组成最大的五位数和最小的五位数（数字不重复），它们的差是（ ）。",
+   "a": [
+    "47411",
+    "48401",
+    "48411"
+   ],
+   "k": 2,
+   "difficulty": 5,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "最大 98500，最小 50089（最高位不能是 0），98500－50089＝48411。",
+   "id": "q_bc69260c-ede9-4376-82b3-4191e06ff78f",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "计算 768 ÷ 24，商的最高位在（ ）位上。",
+   "a": [
+    "个",
+    "十",
+    "百"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "tip": "被除数前两位 76 大于 24，商是两位数，最高位在十位。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_cfa2fb9a-3b88-45e7-a7d8-3cae1078ea1f",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《扁鹊治病》中，蔡桓侯不听劝告，最终（ ）。",
+   "a": [
+    "病死",
+    "逃走了",
+    "痊愈"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_2d60c804-4315-4cb8-8ab6-00924374a5cc",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "伸缩门能自由伸缩，是利用了平行四边形的（ ）。",
+   "a": [
+    "稳定性",
+    "对边相等",
+    "不稳定性"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "平行四边形容易变形，所以伸缩门能拉长缩短；三角形才具有稳定性。",
+   "id": "q_d432006f-40c2-4f90-835f-a1142b8fe944",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《精卫填海》中“炎帝之少女”的“少女”意思是？",
+   "a": [
+    "少年",
+    "年轻的女孩",
+    "小女儿"
+   ],
+   "k": 2,
+   "difficulty": 5,
+   "tip": "古义指小女儿。",
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_2b5ce52b-ea03-419a-8039-a6d24f780d79",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "等腰梯形的两腰（ ）。",
+   "a": [
+    "相等",
+    "互相平行",
+    "互相垂直"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_39d2c5b2-634c-46b8-92c2-5678df6bd4b4",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "360÷4",
+    "36÷4",
+    "360÷400",
+    "36÷40"
+   ],
+   "k": 1,
+   "q": "360÷40 与下面哪个算式的商相同？",
+   "tip": "被除数和除数同时除以10，商不变。",
+   "id": "q_835f04b2-8a01-4843-a095-9e2e69405573",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "juice 的意思是？",
+   "a": [
+    "水",
+    "果汁",
+    "牛奶"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_933f234b-67bd-4dce-a356-ac85fa74ad26",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "multiple",
+   "subject": "数学",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "36",
+    "25",
+    "12",
+    "47"
+   ],
+   "q": "下面哪些数是3的倍数？（ ）",
+   "tip": "各位数字之和能被3整除的数是3的倍数。",
+   "id": "q_27848049-1e68-43d6-b73c-e8cde9d2d9bb",
+   "correctIndices": [
+    0,
+    2
+   ],
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "“天下兴亡，匹夫有责”的意思是（ ）。",
+   "a": [
+    "国家的兴亡，每个人都有责任",
+    "读书比什么都重要",
+    "只有官员才要负责"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_8a4e362d-f38b-4c52-b2d9-d7dc4b0c8d2e",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《麻雀》中，老麻雀从树上飞下来，是因为（ ）。",
+   "a": [
+    "要保护从巢里掉下来的小麻雀",
+    "要啄猎狗",
+    "要自己逃走"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_c7ea745a-a387-4475-a903-c5282a5cc9df",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "station 的意思是？",
+   "a": [
+    "车站",
+    "医院",
+    "学校"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_fb4daed0-cafa-4e17-b63e-cac8280185e7",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《观潮》一课描写的是哪条江的大潮？",
+   "a": [
+    "黄河",
+    "长江",
+    "钱塘江"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_6c032041-81ab-4fa2-b71b-08df43d41ee5",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《普罗米修斯》中，最后是谁救了普罗米修斯？",
+   "a": [
+    "阿波罗",
+    "宙斯",
+    "赫拉克勒斯"
+   ],
+   "k": 2,
+   "difficulty": 4,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_62e68c34-d5b6-4af7-bb89-5f46150ae17f",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "“She can sings well.”这句话是正确的。",
+   "k": 1,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "can 后面要用动词原形，应改为 She can sing well.",
+   "id": "q_e1afbc60-a473-48bf-8338-b4289ef94944",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "英语",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "she is",
+    "she isn't",
+    "he is",
+    "it is"
+   ],
+   "k": 0,
+   "q": "— Is she in the kitchen? — Yes, ____.",
+   "tip": "Is she...?肯定回答Yes, she is.",
+   "id": "q_3131a0e2-6255-46a3-a2ef-10cbff55991d",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "平行四边形具有稳定性。",
+   "k": 1,
+   "difficulty": 2,
+   "tip": "平行四边形容易变形，三角形才具有稳定性。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_ac16b91f-0efb-4ec8-8ec3-de6320bab92d",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“可怜九月初三夜”中“可怜”的意思是？",
+   "a": [
+    "可爱",
+    "值得同情",
+    "可惜"
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "tip": "古义是“可爱”，表达喜爱之情。",
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_3ee0f73d-01ff-4c35-8a99-8b221e1bec23",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "语文",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "唐",
+    "清",
+    "明",
+    "宋"
+   ],
+   "k": 3,
+   "q": "《题西林壁》的作者是（ ）代诗人苏轼。",
+   "tip": "苏轼是北宋诗人，《题西林壁》是宋诗。",
+   "id": "q_b6d6426e-cf5f-4eb1-9633-1888728c8563",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "600",
+    "599",
+    "60",
+    "59"
+   ],
+   "k": 0,
+   "q": "把 5998000 省略万位后面的尾数约是（ ）万。",
+   "tip": "四舍五入到万位，看千位是8进1。",
+   "id": "q_e7b56e2c-7b39-4e45-ad23-414c870d3adf",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "— Where's the library? — It's next to the park. 图书馆在哪里？",
+   "a": [
+    "在公园里面",
+    "在公园旁边",
+    "在公园前面"
+   ],
+   "k": 1,
+   "difficulty": 4,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "next to 是“紧挨着、在……旁边”。",
+   "id": "q_5c43f8ab-334b-443f-8d65-d88361891c11",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "40500000 改写成用“万”作单位的数是？",
+   "a": [
+    "4050万",
+    "405万",
+    "40500万"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "去掉末尾 4 个 0，加上“万”字。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_e84fb505-c452-4177-acdd-4e81351dfc44",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "英语",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "hello",
+    "please",
+    "thanks",
+    "sorry"
+   ],
+   "k": 1,
+   "q": "“请”的英语是（ ）。",
+   "tip": "please表示请。",
+   "id": "q_732d6f7d-3569-421a-bb2a-537209e865d4",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "从平行四边形一条边上的一点向对边画垂线，这点和垂足之间的线段叫做平行四边形的高。",
+   "k": 0,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_fbda5906-8806-4d7a-b341-8bac974e5c0d",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "“春节”的英语常写成 Spring Festival。",
+   "k": 0,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_b5e7e633-b1fc-4992-9009-2b9db5876e3a",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "在算式 □24 ÷ 32 中，要使商是两位数，□ 里最小填（ ）。",
+   "a": [
+    "4",
+    "3",
+    "2"
+   ],
+   "k": 1,
+   "difficulty": 4,
+   "tip": "商是两位数要求前两位 □2 ≥ 32，□ 最小是 3（324 ÷ 32）。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_ba9ffb16-6ba2-4cc7-bf5a-40ab7ad95085",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“凄凉”的反义词是（ ）。",
+   "a": [
+    "冷清",
+    "热闹",
+    "悲伤"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_c512f35b-e327-4ac9-8850-6e4da269105d",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "条形统计图的横轴通常表示（ ）。",
+   "a": [
+    "时间先后",
+    "数量的多少",
+    "统计的项目"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_292630f2-71c4-4dee-b01d-6f1f15e63455",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "I'm going to ____ my grandma.",
+   "a": [
+    "visiting",
+    "visits",
+    "visit"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_e8ef6a8c-42bb-4cab-a938-1d6c8074b27c",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "四（1）班最喜欢的运动：足球 15 人、篮球 10 人、跳绳 8 人、乒乓球 7 人。人数最多的是（ ）。",
+   "a": [
+    "篮球",
+    "跳绳",
+    "足球"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_0b39d584-cce2-48ce-8db2-a807976d825c",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "make 的现在分词是（ ）。",
+   "a": [
+    "makeing",
+    "making",
+    "makking"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "以不发音的 e 结尾，去 e 加 ing：make → making。",
+   "id": "q_14f840bb-b92b-4eff-a7e7-6757b2efa159",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "There are three ____ in the photo.",
+   "a": [
+    "a chicken",
+    "chickens",
+    "chicken"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_7a8109f1-1ea7-4f8a-a2b7-8689ef13863f",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“浩浩荡荡”一般用来形容？",
+   "a": [
+    "光线很暗",
+    "水势大或队伍壮阔",
+    "声音很小"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_5f4bfac6-7088-46d7-91e2-79a3b61e96cd",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“蔬菜”的英语是（ ）。",
+   "a": [
+    "vegetables",
+    "fruits",
+    "sweets"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "vegetables 蔬菜，fruits 水果。",
+   "id": "q_524c0e5e-9c4a-4154-9b98-6fe1aba1c554",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "在同一平面内，不相交的两条直线叫做（ ）。",
+   "a": [
+    "垂线",
+    "平行线",
+    "射线"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "在同一平面内不相交的两条直线互相平行。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_902a87eb-1a26-462f-8798-6f7019f945bb",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“那声音如同山崩地裂”用了什么修辞手法？",
+   "a": [
+    "拟人",
+    "比喻",
+    "夸张"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_a5fc0b08-f174-43b3-aa78-83a4f9b01f33",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "q": "从平行四边形一条边上的一点向对边引一条垂线，这点和垂足之间的线段叫做平行四边形的高。",
+   "tip": "高必须是垂直于对边的线段。",
+   "id": "q_dc12160d-e973-488f-a5f4-2a1ac9bedb04",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "三位数乘两位数，积一定是五位数。",
+   "k": 1,
+   "difficulty": 3,
+   "tip": "例如 100×10=1000，是四位数。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_8af0b43d-6c4f-4ef7-8308-975ba639a5ca",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "最大的八位数与最小的八位数相差 89999999。",
+   "k": 0,
+   "difficulty": 4,
+   "tip": "99999999 − 10000000 = 89999999。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_57e2ad51-7d65-4200-8717-563d20c544c6",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "— Are they playing football? — No, they ____.",
+   "a": [
+    "don't",
+    "isn't",
+    "aren't"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "Are they...? 的否定回答是 No, they aren't.",
+   "id": "q_b061cb54-75d0-45de-9974-cf0cc929850e",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "birthday party 的意思是？",
+   "a": [
+    "生日礼物",
+    "生日蛋糕",
+    "生日聚会"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_0297a1e0-a487-4ced-9f76-864bce7c3d62",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "q": "总价 = 单价 × 数量。",
+   "tip": "单价×数量=总价，这是基本数量关系。",
+   "id": "q_cf65a86a-96ea-47d4-80db-e5514da37160",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "一个长方形果园长 400 米，宽 250 米，它的面积是（ ）公顷。",
+   "a": [
+    "100",
+    "10",
+    "1"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "400×250 = 100000 平方米，100000÷10000 = 10 公顷。",
+   "id": "q_2a540b13-8122-406c-8a5c-15e87e5bd778",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "语文",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "精神非常疲劳，体力消耗已尽",
+    "精神饱满",
+    "非常高兴",
+    "精力充沛"
+   ],
+   "k": 0,
+   "q": "“精疲力竭”的意思是（ ）。",
+   "tip": "竭是尽的意思。",
+   "id": "q_e6a082f1-ae24-4132-a684-ef4a51a95044",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "“齐头并进”的意思是？",
+   "a": [
+    "一起停下来",
+    "不分先后地一齐前进",
+    "整齐地站好"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_efaffa42-880a-4e6b-9bc9-65067d1aa45b",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "线段不能量出长度，射线可以量出长度。",
+   "k": 1,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "线段有两个端点可以量出长度；射线只有一个端点，不能量出长度。",
+   "id": "q_42c6f571-1e34-40ba-8fdd-48f3dc498432",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "612 ÷ 18 = ？",
+   "a": [
+    "33",
+    "36",
+    "34"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "tip": "18 × 34 = 612。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_ede7a4a4-c68d-49ba-8683-d5a4f7404460",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "语文",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "民间故事",
+    "神话",
+    "寓言",
+    "童话"
+   ],
+   "k": 1,
+   "q": "“女娲补天”属于哪类故事？（ ）",
+   "tip": "女娲补天是上古神话。",
+   "id": "q_d84f6506-8bfd-4f82-a31e-1372db04e242",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "Happy birthday! 的意思是？",
+   "a": [
+    "圣诞快乐！",
+    "新年快乐！",
+    "生日快乐！"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_62f5b9c1-3f68-4ac2-a1d6-b4dc3697b0bc",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 2,
+   "q": "每支笔 5 元，买 8 支需要（ ）元。",
+   "a": [
+    "40",
+    "45",
+    "13",
+    "3"
+   ],
+   "k": 0,
+   "tip": "5×8=40元。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_82964627-5ca0-4fdd-a5db-5b5692681509",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 4,
+   "level": "四年级上册",
+   "a": [
+    "6",
+    "10",
+    "8",
+    "12"
+   ],
+   "k": 1,
+   "q": "三人接水分别要 1、2、3 分钟，按从短到长排队，三人等候时间总和是（ ）分钟。",
+   "tip": "1+(1+2)+(1+2+3)=10分钟。",
+   "id": "q_0c2af19e-0ca2-4e31-8a98-4ea13a12945f",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "1 周角等于多少？",
+   "a": [
+    "2 个直角",
+    "4 个平角",
+    "2 个平角"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "1 周角 = 360°，1 平角 = 180°。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_b67c4a79-4250-426d-bf21-e2b00f48115e",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“新年快乐”用英语怎么说？",
+   "a": [
+    "Happy New Year!",
+    "Merry Christmas!",
+    "Happy Birthday!"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_c02ad400-7cb3-4a95-9036-50f761b3958c",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "英语",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "comed",
+    "coming",
+    "comeing",
+    "comes"
+   ],
+   "k": 1,
+   "q": "come 的现在分词是（ ）。",
+   "tip": "come去e加ing：coming。",
+   "id": "q_abd7275a-118f-4588-9403-37c3a27a5de3",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "下面词语书写完全正确的是？",
+   "a": [
+    "慢天卷地",
+    "漫山卷地",
+    "漫天卷地"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_453dc20b-4916-478e-a106-9bbe3e6a7388",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《夜间飞行的秘密》中，科学家从蝙蝠身上得到启示，发明了什么？",
+   "a": [
+    "电灯",
+    "雷达",
+    "飞机"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_603abe63-a27b-4a4e-8f86-e2ca9fb2da42",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "把一张长方形纸沿对角线剪开，得到的两个三角形都是（ ）三角形。",
+   "a": [
+    "直角",
+    "锐角",
+    "钝角"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "长方形的四个角都是直角，剪开后每个三角形都保留一个直角。",
+   "id": "q_65969cfa-7fb8-4f65-807b-fadab8d620b0",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "can 后面的动词要加 ing。",
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "情态动词 can 后面跟动词原形，如 I can swim.",
+   "id": "q_98984916-b3d2-4a0b-8510-e9bef7ed91d6",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“但使龙城飞将在，不教胡马度阴山”中“飞将”指的是（ ）。",
+   "a": [
+    "李广",
+    "卫青",
+    "岳飞"
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_a4c09eed-df22-4cd8-855e-c036826e79de",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "4000000000 是几位数？",
+   "a": [
+    "九位数",
+    "十位数",
+    "十一位数"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_bfeae6ce-d57d-475c-b4c2-b260b191e0cf",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "250 × 40 的积的末尾有 4 个 0。",
+   "k": 0,
+   "difficulty": 3,
+   "tip": "250×40=10000，末尾 4 个 0。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_ed0f82db-0674-4686-a514-90b9ca8ebc05",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“兴致勃勃”的意思是（ ）。",
+   "a": [
+    "兴趣很浓、情绪高涨",
+    "很高傲",
+    "很生气"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_88b6520b-f708-4027-b5c7-a02ef4be84d7",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "语文",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "叶圣陶",
+    "冰心",
+    "巴金",
+    "老舍"
+   ],
+   "k": 2,
+   "q": "《繁星》的作者是（ ）。",
+   "tip": "《繁星》是巴金的作品。",
+   "id": "q_bbc600e9-b529-49cc-9da6-9be44b8b33a0",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "《出塞》主要表达了诗人对边塞风光的赞美之情。",
+   "k": 1,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "《出塞》借“但使龙城飞将在，不教胡马度阴山”表达希望良将守边、平息战事的愿望。",
+   "id": "q_c8c343e4-2eb7-4cb6-a2d8-fc8fe1ab306f",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "We're going to 后面要用动词的 ing 形式。",
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "be going to + 动词原形，表示打算做某事。",
+   "id": "q_89b4dbb7-e243-4821-8225-c7968dd469da",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "There ____ a cat under the desk.",
+   "a": [
+    "are",
+    "have",
+    "is"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_9fa0298c-09ca-4623-ae18-b49a3eae73f4",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“超市”的英语是？",
+   "a": [
+    "station",
+    "supermarket",
+    "cinema"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_4143c9f8-194e-4577-b4bb-cc19dcd562ba",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "一辆汽车每小时行 80 千米，3 小时行多少千米？",
+   "a": [
+    "83 千米",
+    "240 千米",
+    "160 千米"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_8bf1f3ff-c0aa-43f1-8896-26bc15fa48bb",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "present 的意思是？",
+   "a": [
+    "现在",
+    "礼物",
+    "父母"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_02091512-ad26-4f87-8eb4-a3100f4b4f6d",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 5,
+   "level": "四年级上册",
+   "a": [
+    "20",
+    "24",
+    "12",
+    "16"
+   ],
+   "k": 0,
+   "q": "甲、乙、丙接水分别要 2、4、6 分钟。按用时从短到长排队，三人等候时间总和是（ ）分钟。",
+   "tip": "等候总和=2+(2+4)+(2+4+6)=20分钟。",
+   "id": "q_1d7ff8b2-87a6-4fad-9959-04d134ac2e06",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "每次最多烙 2 张饼，每面 3 分钟。烙 4 张饼最少需要（ ）分钟。",
+   "a": [
+    "12",
+    "24",
+    "18"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "tip": "两张一组，每组 6 分钟，共 12 分钟。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_b5ba13e6-fb52-4e6c-9794-2dbc91524d55",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "I'm going to ____ the long jump.",
+   "a": [
+    "doing",
+    "do",
+    "does"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_22cec01d-63d8-4c22-a2da-fe6fc771a45e",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "试商时如果发现商大了，应该（ ）。",
+   "a": [
+    "把商调小",
+    "把商调大",
+    "直接重算整题"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_11d15731-1ce2-4c28-9082-f6aecadb46cc",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "Sorry, you can't. 的意思是（ ）。",
+   "a": [
+    "对不起，不行。",
+    "对不起，我错了。",
+    "没关系。"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "can't = cannot，表示不允许。",
+   "id": "q_91bfebea-9cab-4668-bcf2-42915838208e",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "cinema 的意思是？",
+   "a": [
+    "公园",
+    "电影院",
+    "图书馆"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_1963a443-9a0d-4b35-a49e-a81d9b498431",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "be going to 后面的动词要用（ ）。",
+   "a": [
+    "ing 形式",
+    "过去式",
+    "动词原形"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "be going to 表示打算，后面跟动词原形。",
+   "id": "q_f0369c48-f755-4a79-865c-7a283cb460ae",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“随遇而安”的意思是（ ）。",
+   "a": [
+    "随便找个地方住",
+    "遇到困难就放弃",
+    "能适应各种环境，在任何环境里都能安然自得"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "随遇而安指不论处在什么环境都能安然自得。",
+   "id": "q_d05e10f2-75ea-4eac-a06b-5df14d24ae0e",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“她正在拍照”用英语怎么说？",
+   "a": [
+    "She takes a photo.",
+    "She's taking a photo.",
+    "She's take a photo."
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_81202f52-8dd7-4c5a-ab5c-6cd2f0aa9906",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "英语",
+   "difficulty": 2,
+   "q": "“他跑得快”用英语说是（ ）。",
+   "a": [
+    "He can run fast.",
+    "He can runs fast.",
+    "He is can run fast.",
+    "He can running fast."
+   ],
+   "k": 0,
+   "tip": "can + 动词原形run。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_db78360e-4dce-46ae-bb61-ad833c072b3b",
+   "level": ""
+  },
+  {
+   "type": "multiple",
+   "q": "蟋蟀的住宅有哪些特点？",
+   "a": [
+    "排水优良",
+    "有温和的阳光",
+    "里面非常潮湿",
+    "建在大树上"
+   ],
+   "correctIndices": [
+    0,
+    1
+   ],
+   "difficulty": 2,
+   "tip": "课文写蟋蟀慎重选择住址，一定要排水优良、有温和的阳光。",
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_630834a8-5edb-4708-964a-1035b96ac964",
+   "bank": "默认题库"
+  },
+  {
+   "type": "multiple",
+   "q": "下面哪些句子是正确的？",
+   "a": [
+    "He can swims.",
+    "She is reading.",
+    "They are play football.",
+    "I can jump high."
+   ],
+   "correctIndices": [
+    1,
+    3
+   ],
+   "difficulty": 4,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "can 后用动词原形；现在进行时要 be + ing，They are play 应改为 They are playing。",
+   "id": "q_baf1fc08-0757-491a-a4b0-ff4329dc90c6",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "《鹿柴》的作者是宋代诗人苏轼。",
+   "k": 1,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "《鹿柴》是唐代王维的作品，出自《辋川集》。",
+   "id": "q_f25ce650-344b-4d78-a2e5-537b562643a1",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“诸儿竞走取之，唯戎不动”中“唯”的意思是（ ）。",
+   "a": [
+    "只有",
+    "害怕",
+    "唯一"
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_6a77bd04-1a40-4dec-9741-db967566d120",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "语文",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "安之若素",
+    "斤斤计较",
+    "愤愤不平",
+    "左顾右盼"
+   ],
+   "k": 0,
+   "q": "“随遇而安”的近义词是（ ）。",
+   "tip": "随遇而安指能适应各种环境。",
+   "id": "q_295897db-489e-4fc9-9b49-317ad083e141",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "The park is ____ the station.（在车站旁边）",
+   "a": [
+    "in",
+    "on",
+    "next to"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_bd20df0f-78ed-4058-b356-429cfbf9e7e5",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "can 后面的动词要用（ ）。",
+   "a": [
+    "动词原形",
+    "动词 ing 形式",
+    "动词过去式"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "情态动词 can 后面一律跟动词原形。",
+   "id": "q_f3e8632d-810e-4504-a2e3-73ec1b0e47a8",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "蟋蟀的住宅出口处总有什么？",
+   "a": [
+    "一条小河",
+    "一堆石头",
+    "一丛草"
+   ],
+   "k": 2,
+   "difficulty": 5,
+   "tip": "出口处总有一丛草半掩着，用来隐蔽。",
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_84317b0d-5705-4f28-a4c5-6ea8ade3a87b",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "650 ÷ 25 = ？",
+   "a": [
+    "25",
+    "24",
+    "26"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "tip": "25 × 26 = 650。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_c84e2e4a-b0a1-4948-b75b-5fbcf14bc947",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "q": "边长是 100 米的正方形，面积是 1 公顷。",
+   "tip": "100×100=10000平方米=1公顷。",
+   "id": "q_fb08d1ab-4647-47ca-9e04-88220008b8c8",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "subject": "英语",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "kite",
+    "chicken",
+    "kitchen",
+    "cook"
+   ],
+   "k": 2,
+   "q": "“厨房”的英语是（ ）。",
+   "tip": "kitchen是厨房。",
+   "id": "q_09014370-d6c1-4522-bca3-516d45e3d793",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 1,
+   "level": "四年级上册",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "q": "1 平方千米 = 100 公顷。",
+   "tip": "1平方千米=100公顷=1000000平方米。",
+   "id": "q_06505451-051e-4829-b7b7-5aac2610f2ac",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "multiple",
+   "subject": "数学",
+   "difficulty": 4,
+   "level": "四年级上册",
+   "a": [
+    "菱形",
+    "梯形",
+    "长方形",
+    "正方形"
+   ],
+   "q": "下面图形中，属于平行四边形的有（ ）。",
+   "tip": "梯形只有一组对边平行，不属于平行四边形。",
+   "id": "q_b463ebf0-ec53-43e4-89c1-f16d4c460b79",
+   "correctIndices": [
+    0,
+    2,
+    3
+   ],
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "表示“傍晚”的“暮”，应该选哪个字？",
+   "a": [
+    "暮（下面是日）",
+    "幕（下面是巾）",
+    "墓（下面是土）"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "tip": "“暮”与时间有关，下面是“日”。",
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_1b81a395-a0df-4663-a4dc-c35b3db1a389",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "烧水 10 分钟、洗杯子 2 分钟、泡茶 1 分钟，合理安排最少需要（ ）分钟。",
+   "a": [
+    "13",
+    "10",
+    "11"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "tip": "烧水时洗杯子，水开后泡茶 1 分钟，共 11 分钟。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_682f81c9-b1f0-4797-89a2-ff7d19cf5d88",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《纪昌学射》中，纪昌的老师是（ ）。",
+   "a": [
+    "后羿",
+    "扁鹊",
+    "飞卫"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_071694cc-da2e-4029-b5d3-f0530450419e",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“他们正在听音乐”用英语怎么说？",
+   "a": [
+    "They're listening to music.",
+    "They're listen to music.",
+    "They listening music."
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "listen 的现在分词是 listening，listen to music 是固定搭配。",
+   "id": "q_66ecaae6-3d3a-4602-930b-fce6a7ff9025",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "twelve 表示的数字是？",
+   "a": [
+    "20",
+    "12",
+    "2"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_64e38337-a392-46f3-a662-cf6354ff3a7c",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "long jump 的意思是？",
+   "a": [
+    "跳高",
+    "跳远",
+    "长跑"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_fe2196ed-3f51-4d49-bb61-9d842c9053e5",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "写一件事只要交代清楚结果就可以了，时间、地点、人物都可以不写。",
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "写事要把时间、地点、人物和起因、经过、结果交代清楚。",
+   "id": "q_8ae4fae5-bd6e-4733-8106-219a6ed73b29",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "下面哪个数读作“三百万零五十”？",
+   "a": [
+    "30000500",
+    "3000050",
+    "300050"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "tip": "万级是 300，个级是 0050，读作三百万零五十。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_da446b57-ee4c-4608-8664-921edb8ad5bf",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "学校有图书 840 本，平均分给 28 个班，每班分多少本？",
+   "a": [
+    "30 本",
+    "28 本",
+    "40 本"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "840 ÷ 28 = 30。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_2505e279-70ca-4cc9-a2b8-67aa266d00b8",
+   "bank": "默认题库"
+  },
+  {
+   "type": "multiple",
+   "subject": "语文",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "震耳欲聋",
+    "山崩地裂",
+    "绿色",
+    "鸦雀无声"
+   ],
+   "q": "下面哪些词语是描写声音的？（ ）",
+   "tip": "绿色是颜色，其余都描写声音。",
+   "id": "q_42d94412-a27f-4533-928f-74e02864a00e",
+   "correctIndices": [
+    0,
+    1,
+    3
+   ],
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "下面哪种图形不容易变形？",
+   "a": [
+    "三角形",
+    "长方形",
+    "平行四边形"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_4514312c-a6d6-45b3-a1b1-88d6a50fad2b",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“若隐若现”的意思是？",
+   "a": [
+    "完全看不见",
+    "非常清楚",
+    "看不清楚，隐隐约约"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_a0b4f504-30df-465d-8475-9195e4d3d7f7",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "《雪梅》告诉我们：雪比梅更美，梅没有什么长处。",
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "《雪梅》说“梅须逊雪三分白，雪却输梅一段香”，梅和雪各有长短。",
+   "id": "q_697e20e8-079b-4060-8107-6120daa42e80",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "一个等腰梯形的周长是 20 厘米，上底 3 厘米，下底 5 厘米，一条腰长（ ）厘米。",
+   "a": [
+    "12",
+    "6",
+    "5"
+   ],
+   "k": 1,
+   "difficulty": 4,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "两腰相等：(20－3－5)÷2 = 6 厘米。",
+   "id": "q_a78376c5-70ba-4a1b-b0f0-e992de9a555a",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "Go straight on. 是告诉别人向左转。",
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "go straight on 是一直往前走；向左转是 turn left。",
+   "id": "q_04668a84-8427-4623-b211-af48dac5a13a",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "用 1 格表示 2 个单位的条形统计图，8 个单位要画（ ）格。",
+   "a": [
+    "16",
+    "8",
+    "4"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_eb106066-8c4e-441c-9991-67b1a60e088f",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "一列火车每小时行 160 千米，12 小时行多少千米？",
+   "a": [
+    "1920 千米",
+    "192 千米",
+    "1720 千米"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_da6e6fda-12e9-4b89-a505-1831f38a9932",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "被除数不变，除数乘 2，商（ ）。",
+   "a": [
+    "乘 2",
+    "除以 2",
+    "不变"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "被除数不变时，除数扩大几倍，商就缩小到原来的几分之一。",
+   "id": "q_8ad09751-7e48-4941-a74d-7c774eb3581e",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“横看成岭侧成峰”的下一句是？",
+   "a": [
+    "只缘身在此山中",
+    "远近高低各不同",
+    "半江瑟瑟半江红"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_77318a2e-ae62-4832-b795-2e4349ad2509",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "《呼风唤雨的世纪》讲的是 19 世纪科学技术的发展。",
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "课文讲的是 20 世纪（1900—1999 年）这一百年的科技发展。",
+   "id": "q_0505abed-01ea-47c2-8078-0177bb9f9b20",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 3,
+   "q": "△÷40=7……□，□里最大能填（ ）。",
+   "a": [
+    "39",
+    "41",
+    "38",
+    "40"
+   ],
+   "k": 0,
+   "tip": "余数最大是除数-1=39。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_27d1a238-d219-4202-83b1-9ae954a4b565",
+   "level": ""
+  },
+  {
+   "type": "boolean",
+   "q": "被除数末尾有 0，商的末尾也一定有 0。",
+   "k": 1,
+   "difficulty": 3,
+   "tip": "如 150 ÷ 30 = 5，商的末尾没有 0。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_160c0d4f-3eba-4e3e-81c8-177fd1e63709",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "5006000",
+    "5060000",
+    "560000",
+    "5600000"
+   ],
+   "k": 1,
+   "q": "下面三个数中，最大的是（ ）。",
+   "tip": "比较数位和最高位。",
+   "id": "q_d0d272dc-11c6-4545-839b-2cbb75860868",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "q": "把角的两条边画得越长，角就越大。",
+   "tip": "角的大小与边的长短无关，只与张开程度有关。",
+   "id": "q_5de53ed3-fe85-43cf-b426-7437e3cb9dca",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "《精卫填海》选自哪部古书？",
+   "a": [
+    "《论语》",
+    "《山海经》",
+    "《西游记》"
+   ],
+   "k": 1,
+   "difficulty": 4,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_85a84a85-83a8-41b2-98a4-6a28571b950b",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "257",
+    "247",
+    "240",
+    "265"
+   ],
+   "k": 0,
+   "q": "△÷30=8……17，△是（ ）。",
+   "tip": "30×8+17=257。",
+   "id": "q_e7f73d2b-997a-4b5f-a2e1-314ca48c4918",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "“灌溉”的意思是（ ）。",
+   "a": [
+    "修建房屋",
+    "把水引到田里",
+    "开垦荒地"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_edc8bad5-282c-43ad-83b5-e7a88eb312f0",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 3,
+   "q": "除数是 15，商是 6，余数最大是（ ）。",
+   "a": [
+    "16",
+    "13",
+    "15",
+    "14"
+   ],
+   "k": 3,
+   "tip": "余数必须比除数小，最大是除数-1=14。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_9446c196-d823-44cb-bfab-24ab93bbc986",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "“下周”用英语怎么说？",
+   "a": [
+    "last week",
+    "next week",
+    "this week"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_18743cf9-994a-4aae-8e9a-2f3d5add92c6",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "9",
+    "4",
+    "36",
+    "12"
+   ],
+   "k": 2,
+   "q": "两个数相除，商是 12，如果除数除以 3，商是（ ）。",
+   "tip": "除数缩小3倍，商扩大3倍。",
+   "id": "q_28dd9c26-5e3b-4556-8661-a0ba1e1a4d3d",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "London is the capital of ____.",
+   "a": [
+    "China",
+    "America",
+    "England"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "伦敦是英国（英格兰）的首都。",
+   "id": "q_4df7d2bc-2bfc-4063-bf5f-379cc98a3744",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "一格代表 3 人，最长的直条画了 6 格，这个数量是（ ）人。",
+   "a": [
+    "6",
+    "9",
+    "18"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_7daf284c-e0f8-42bb-9c75-7205616ad548",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《牛和鹅》里让“我”改变看法的人是（ ）。",
+   "a": [
+    "爸爸",
+    "金奎叔",
+    "老师"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_270ca63e-83ca-4e9d-978d-f27fd4495c84",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "375 ÷ 25 = ？",
+   "a": [
+    "12",
+    "25",
+    "15"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "25 × 15 = 375。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_8fb5584d-1c6b-47b1-8267-78a927609be2",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《纪昌学射》中，纪昌先练的是（ ）。",
+   "a": [
+    "眼力：盯住目标不眨眼",
+    "射箭的手法",
+    "臂力"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_7af55443-2c63-4da1-bfbe-04ceb13f3e79",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "145 × 12 = ？",
+   "a": [
+    "174",
+    "1740",
+    "17400"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_05691f47-1f29-4f75-967f-12ecc4f98a6a",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "下面说法正确的是？",
+   "a": [
+    "线段可以向一端延伸",
+    "直线可以向两端无限延伸",
+    "射线有两个端点"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_d4216714-7048-4b0b-aa21-9e7948a33108",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "单价 × 数量 = ？",
+   "a": [
+    "路程",
+    "总价",
+    "时间"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_b1fe283e-a859-4333-a3b7-3f2ec9e3a19a",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "语文",
+   "difficulty": 3,
+   "q": "“我基本上把作业全部做完了”这句话没有语病。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "tip": "“基本上”和“全部”矛盾，属语病。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_90e080be-30a2-4aa3-ae54-ea32af50ad8d",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "“钟”的英语是（ ）。",
+   "a": [
+    "cloud",
+    "coat",
+    "clock"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "clock 是钟；watch 是手表。",
+   "id": "q_32feb927-30f4-4089-9ac0-c61925c4ef3e",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "一亿里面有 10 个千万。",
+   "k": 0,
+   "difficulty": 1,
+   "tip": "10 个一千万就是一亿。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_c21a6e8c-101d-4b3c-af19-c16017cf9396",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "两组对边分别平行、四个角都是直角的四边形是（ ）。",
+   "a": [
+    "一般的平行四边形",
+    "梯形",
+    "长方形"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_8a1b9944-e43f-4d5b-91da-0b66bd1b9eea",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "除数是 24，商是 13，余数最大是（ ）。",
+   "a": [
+    "12",
+    "24",
+    "23"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "tip": "余数必须比除数小，最大是 24 − 1 = 23。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_2fa5fb8f-cd5a-4986-8184-086a8b7ede46",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "《普罗米修斯》是中国古代神话故事。",
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "普罗米修斯是古希腊神话中为人类盗取火种的神。",
+   "id": "q_627945c8-aafc-4f6f-82c6-c897c8ba0758",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "25 × 40 = ？",
+   "a": [
+    "1000",
+    "10000",
+    "100"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_5bc2a5b6-c784-4ae8-b1f7-82c60e1f5bbf",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "过直线外一点画已知直线的垂线，可以画（ ）条。",
+   "a": [
+    "1",
+    "无数",
+    "2"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_088146c8-7a0a-4abd-9c83-c6b2caa4e55c",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "next to 的意思是？",
+   "a": [
+    "紧挨着、在……旁边",
+    "在……前面",
+    "在……上面"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_18b092ab-af52-4601-91e1-d2b5434e0967",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "英语",
+   "difficulty": 1,
+   "level": "四年级上册",
+   "a": [
+    "break",
+    "bread",
+    "breads",
+    "breed"
+   ],
+   "k": 1,
+   "q": "“面包”的英语是（ ）。",
+   "tip": "bread是不可数名词，没有复数。",
+   "id": "q_073dfa4a-3d27-45ad-96b2-883356c3582c",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 2,
+   "q": "6 平方千米 = （ ）公顷。",
+   "a": [
+    "60",
+    "6000",
+    "60000",
+    "600"
+   ],
+   "k": 3,
+   "tip": "1平方千米=100公顷，6平方千米=600公顷。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_9f462529-a42b-47df-be80-f4608023f378",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "200000",
+    "20000",
+    "2000",
+    "20"
+   ],
+   "k": 1,
+   "q": "一个果园占地 2 公顷，合（ ）平方米。",
+   "tip": "2×10000=20000平方米。",
+   "id": "q_cabb8fdd-c690-4b48-9d02-a0b805610f4e",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 3,
+   "q": "一个数除以 60，商是 5，余数是 28，这个数是（ ）。",
+   "a": [
+    "308",
+    "332",
+    "300",
+    "328"
+   ],
+   "k": 3,
+   "tip": "被除数=商×除数+余数=5×60+28=328。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_9d3e6d2a-a6c3-404e-98b5-57a4d0dc5ed8",
+   "level": ""
+  },
+  {
+   "type": "text",
+   "q": "125 × 8 = （  ）",
+   "answers": [
+    "1000"
+   ],
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_b296c82d-4591-438f-a894-54459c9de2f5",
+   "a": [],
+   "k": 0,
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "估算 358 ÷ 42，商大约是（ ）。",
+   "a": [
+    "8",
+    "7",
+    "9"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "tip": "把 42 看作 40，358 约是 360，360 ÷ 40 = 9。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_2027a136-51b0-4973-aa1e-da219039f8e6",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "306 × 25 = ？",
+   "a": [
+    "7650",
+    "765",
+    "7560"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_d03634ae-dcac-4131-9a54-1f0aeb21f961",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "text",
+   "q": "一个数由 5 个百万和 4 个十组成，这个数是（  ）。",
+   "answers": [
+    "5000040"
+   ],
+   "difficulty": 3,
+   "tip": "百万位写 5，十位写 4，其余数位补 0。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_6c5e4e31-8016-4ed6-a2c7-1cff293e0145",
+   "a": [],
+   "k": 0,
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "语文",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "对偶",
+    "拟人",
+    "夸张",
+    "比喻"
+   ],
+   "k": 2,
+   "q": "“飞流直下三千尺”用了什么修辞手法？（ ）",
+   "tip": "三千尺是夸大说法，属于夸张。",
+   "id": "q_9e89cad2-bd20-4793-9c5a-f20007581c7e",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "无数",
+    "2",
+    "4",
+    "1"
+   ],
+   "k": 0,
+   "q": "梯形有（ ）条高。",
+   "tip": "梯形上下底之间可以画无数条高。",
+   "id": "q_82a42afa-6fca-4319-b123-fed328afc6bb",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "每箱牛奶 24 瓶，288 瓶可以装多少箱？",
+   "a": [
+    "12 箱",
+    "10 箱",
+    "14 箱"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "288 ÷ 24 = 12。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_8daabc13-8c6c-465d-bc8b-813f53eadf8f",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "被除数和除数同时加上 10，商不变。",
+   "k": 1,
+   "difficulty": 3,
+   "tip": "商不变规律只适用于同时乘或除以相同的数（0 除外）。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_8402d87b-9355-4b0f-81be-138130d40973",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“好问则裕，自用则小”出自哪部古书？",
+   "a": [
+    "《尚书》",
+    "《孟子》",
+    "《论语》"
+   ],
+   "k": 0,
+   "difficulty": 5,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_1932ee33-ac2f-4506-90e2-4d8bf8cda8d4",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《出塞》的作者是（ ）。",
+   "a": [
+    "王翰",
+    "李清照",
+    "王昌龄"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_c9eb03f8-24d7-432a-98a6-9a8e6694e750",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“弹钢琴”用英语怎么说？",
+   "a": [
+    "play the piano",
+    "play a piano",
+    "play piano"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "tip": "乐器前要加 the。",
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_5c09519e-c03a-44ea-9f4c-0aaf53124680",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《一个豆荚里的五粒豆》的作者是哪国人？",
+   "a": [
+    "法国",
+    "英国",
+    "丹麦"
+   ],
+   "k": 2,
+   "difficulty": 4,
+   "tip": "安徒生是丹麦作家。",
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_f5024511-1ad5-4de6-a83f-fce21b40743d",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "同时做两件事，一定比先后做节省时间。",
+   "k": 1,
+   "difficulty": 3,
+   "tip": "只有互不干扰、不需要同一个人同时操作时才能真正同时进行。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_15b283f8-a971-45c8-9a63-ad72deaf9611",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "百万位",
+    "个位",
+    "千位",
+    "万位"
+   ],
+   "k": 3,
+   "q": "十万位右边一位是（ ）。",
+   "tip": "数位顺序：...百万位、十万位、万位...",
+   "id": "q_ec50ff0e-afa5-4303-8393-de04902434da",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "Father Christmas 指的是？",
+   "a": [
+    "父亲",
+    "圣诞老人",
+    "叔叔"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_0bcc2ef9-951d-4f87-84c5-38faea5b4138",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 3,
+   "q": "在有余数的除法中，余数可以等于除数。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "tip": "余数一定要比除数小。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_d6ec0ef9-ea2d-4932-a1e7-7319e7500b47",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "每次最多烙 2 张饼，每面 3 分钟。烙 5 张饼最少需要（ ）分钟。",
+   "a": [
+    "12",
+    "18",
+    "15"
+   ],
+   "k": 2,
+   "difficulty": 4,
+   "tip": "5 张饼共 10 个面，每次 2 面需 5 次，5 × 3 = 15 分钟。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_f2dc52ed-1988-49f8-9d43-25ab09af4062",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "下面说法正确的是（ ）。",
+   "a": [
+    "平行四边形的对边相等",
+    "平行四边形只有一组对边平行",
+    "梯形的两组对边都平行"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_fff54b0f-7c10-44a2-b596-0cf15128c4d2",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“蟋蟀”的正确读音是？",
+   "a": [
+    "xī shuài",
+    "qī shuài",
+    "xī shuò"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_df0b30a1-dd2e-4551-b08c-9e8ebf9a7fc5",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "《走月亮》是一篇说明文，主要介绍月亮的科学知识。",
+   "k": 1,
+   "difficulty": 1,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "《走月亮》是吴然写的散文，写“我”和阿妈在月光下散步。",
+   "id": "q_bdfd3b05-8aaf-4fa5-b5c0-b8fc7ff82639",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "jump 的现在分词是？",
+   "a": [
+    "jumps",
+    "jumping",
+    "jumpping"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_d7c9a0e5-6cc3-4251-8673-7e72f6fca94a",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“昂首东望”中“昂首”的意思是？",
+   "a": [
+    "转过身",
+    "抬起头",
+    "低下头"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_c6f72b9f-0636-4b63-88a2-a60dc56425b1",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "英语",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "living room",
+    "classroom",
+    "bathroom",
+    "bedroom"
+   ],
+   "k": 2,
+   "q": "“卫生间”的英语是（ ）。",
+   "tip": "bathroom是卫生间。",
+   "id": "q_5e9e280d-11e3-4bbb-991f-9f64061babfd",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "估算 198 × 21，结果最接近下面哪个数？",
+   "a": [
+    "4000",
+    "40000",
+    "2000"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "tip": "约等于 200×20=4000。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_b37d07a1-eb43-40c2-9cf9-966168fdc944",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“怒号”中“号”的读音是（ ）。",
+   "a": [
+    "hào",
+    "háo",
+    "hāo"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "“怒号”指大声呼啸，号读 háo；号角、号码读 hào。",
+   "id": "q_ef4799dd-89fe-45e9-bd80-ca79a7868d20",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《呼风唤雨的世纪》引用了哪句诗来形容20世纪的成就？",
+   "a": [
+    "忽如一夜春风来，千树万树梨花开",
+    "一道残阳铺水中",
+    "不识庐山真面目"
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_a4496624-7cb7-408a-a416-bf44411a705b",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "一千万一千万地数，数 10 次就是一亿。",
+   "k": 0,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_dca36f41-5076-4d2e-87a0-8f3d735bb3c8",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "两条边张开的程度",
+    "角朝哪个方向",
+    "顶点的位置",
+    "两条边的长短"
+   ],
+   "k": 0,
+   "q": "角的大小取决于（ ）。",
+   "tip": "角的大小只看张开程度，与边长无关。",
+   "id": "q_15a4a7f0-7856-43dd-bbff-169bf77cf0b3",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "q": "Can I have...? 用来询问天气情况。",
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "Can I have...? 是礼貌地索要东西或请求许可；问天气用 What's the weather like?",
+   "id": "q_b0271fee-7ee2-4c54-906a-0d1801412875",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "text",
+   "subject": "语文",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [],
+   "k": 0,
+   "answers": [
+    "叶圣陶"
+   ],
+   "q": "《爬山虎的脚》的作者是（ ）。",
+   "tip": "叶圣陶的观察散文。",
+   "id": "q_7b0dc10b-adff-4c9b-b476-958cd5cf2819",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 2,
+   "q": "条形统计图中，直条越长表示的数量越多。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "tip": "直条高度（长度）代表数量，越长越多。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_9f9b3eab-30eb-4a59-82a9-f89699b98824",
+   "level": ""
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 2,
+   "q": "在同一平面内，不相交的两条直线互相平行。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "tip": "前提必须是'同一平面内'。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_5de1b3b6-50ff-4059-90d1-d22802317e7d",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "用一副三角尺可以画出的角是？",
+   "a": [
+    "75°",
+    "100°",
+    "80°"
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "tip": "30° + 45° = 75°。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_ac658f93-737f-41d8-88e7-90e7365aff6e",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《爬天都峰》中，天都峰的特点是（ ）。",
+   "a": [
+    "又美又平",
+    "又矮又平",
+    "又高又陡"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_58edd799-3e26-464a-a30e-387e3464d7db",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "最小的六位数是 1000000。",
+   "k": 1,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "1000000 是七位数；最小的六位数是 100000。",
+   "id": "q_7ccde18a-601d-45a1-ab1c-d79247495989",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "《蟋蟀的住宅》选自叶圣陶的《稻草人》。",
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "《蟋蟀的住宅》作者是法国昆虫学家法布尔，选自《昆虫记》。",
+   "id": "q_3c11452d-3ca6-47bb-bfd7-0b8dd399efee",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“身体结实”中“结实”的意思是（ ）。",
+   "a": [
+    "牢固",
+    "健壮",
+    "朴素"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_125daf70-b95b-4f83-8566-ea700d698d1b",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“一个汉堡”用英语怎么说？",
+   "a": [
+    "a cake",
+    "a hamburger",
+    "a hot dog"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_42824239-1a98-484b-a270-43900f515f7b",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "600000000 里面有 6 个什么？",
+   "a": [
+    "百万",
+    "亿",
+    "千万"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_549effb9-b7db-40a7-98bb-399bd9c18053",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "把 987654000 四舍五入到亿位，约是多少？",
+   "a": [
+    "10 亿",
+    "9 亿",
+    "98 亿"
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "tip": "千万位上是 8，向亿位进 1，9 亿 + 1 亿 = 10 亿。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_48b2116b-3288-40c8-a6d1-c37b263fa760",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "— Can I have some cake? — ____（给你）",
+   "a": [
+    "You're welcome.",
+    "Thank you.",
+    "Here you are."
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_480997b5-c664-4380-ab17-d32492e039a1",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "用 3、0、0、5、8 组成的最大的五位数是？",
+   "a": [
+    "80530",
+    "85300",
+    "85003"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "把数字从大到小排：8、5、3、0、0。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_0311076f-d844-4ced-b7b5-d60fd53ad29e",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "1 公顷 = 1000 平方米。",
+   "k": 1,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "边长 100 米的正方形面积是 1 公顷，100×100=10000 平方米。",
+   "id": "q_a5b9c063-e685-4043-ba75-69ab37b5d019",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "算盘上一颗上珠表示 1。",
+   "k": 1,
+   "difficulty": 2,
+   "tip": "算盘上一颗上珠表示 5，一颗下珠表示 1。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_0d384f46-5d16-43ce-a188-6e7298e55b5b",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "梯形是特殊的平行四边形。",
+   "k": 1,
+   "difficulty": 2,
+   "tip": "梯形只有一组对边平行，不是平行四边形。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_92045024-d770-4ec6-8698-59f9bf148910",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“面条”的英语是？",
+   "a": [
+    "rice",
+    "noodles",
+    "bread"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_6dd878db-2dd7-44e3-893b-9d25f09d5637",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "复述故事可以按事情发展顺序，抓住关键情节来讲。",
+   "k": 0,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_4d8a7894-63a7-444f-9886-0ef5b983986f",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 3,
+   "q": "学校操场面积约 2 公顷，也就是（ ）平方米。",
+   "a": [
+    "20",
+    "200000",
+    "2000",
+    "20000"
+   ],
+   "k": 3,
+   "tip": "2×10000=20000平方米。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_aed0ddef-3b2c-4d18-8f7e-571282a22108",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "Turn left. 的意思是（ ）。",
+   "a": [
+    "向右转",
+    "一直走",
+    "向左转"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "left 是左，right 是右。",
+   "id": "q_7ef1b369-2ac3-49b0-9ea2-eeaa496180a5",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“加油！”用英语怎么说？",
+   "a": [
+    "Go back!",
+    "Sit down!",
+    "Come on!"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_92662d1b-eb6c-4dae-a548-bcb47b7cb1fe",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《为中华之崛起而读书》写的是（ ）少年时的故事。",
+   "a": [
+    "毛泽东",
+    "周恩来",
+    "鲁迅"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_7fc8b090-2947-4e3d-b8ec-cde95607a7b9",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "钟面上从 3 时到 3 时 15 分，分针转过的角度是（ ）。",
+   "a": [
+    "15°",
+    "30°",
+    "90°"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "分针走 15 分钟，走了 3 大格，每大格 30°，共 90°。",
+   "id": "q_6f21741f-97fb-452c-850d-ea7828f48758",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《延安，我把你追寻》中，“延安精神”主要指（ ）。",
+   "a": [
+    "自力更生、艰苦奋斗",
+    "贪图享受",
+    "自由自在"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_b62298d3-cf0b-4bfd-b06d-1366415c09e2",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《女娲补天》中，女娲用什么补好了天？",
+   "a": [
+    "用泥土",
+    "用木头",
+    "炼五色石"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_f572c43f-eb6b-480d-a84b-6e7ce665701f",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "Excuse me. 的意思是？",
+   "a": [
+    "非常感谢",
+    "打扰一下（请问）",
+    "对不起（道歉）"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_f0b8833a-45b1-49b7-b211-c7eb41f8df85",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "一个数除以 40，商是 7，余数是 25，这个数是（ ）。",
+   "a": [
+    "325",
+    "305",
+    "280"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "tip": "40 × 7 + 25 = 305。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_c6f09864-00de-4402-b662-9e96dc34ed4c",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "每次最多烙 2 张饼，每面 2 分钟。烙 3 张饼最少需要（ ）分钟。",
+   "a": [
+    "8",
+    "6",
+    "12"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "tip": "6 个面需 3 次，每次 2 分钟，共 6 分钟。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_18c1d740-caf8-4647-8e19-723b6f1fa3f7",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "“He is reading.”是一个否定句。",
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "这是肯定句，否定句应为 He isn't reading.",
+   "id": "q_5cf30425-07f0-4fc5-a562-32a9db5cc806",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "He ____ sleeping. He's reading.",
+   "a": [
+    "not",
+    "don't",
+    "isn't"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "现在进行时的否定在 be 后加 not，主语 he 用 isn't。",
+   "id": "q_7ed07158-6a5d-488c-b56f-b71fc75e831f",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "一个数由 3 个亿、5 个万和 8 个一组成，这个数是（ ）。",
+   "a": [
+    "300500008",
+    "300050008",
+    "305000008"
+   ],
+   "k": 1,
+   "difficulty": 4,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "分级写：3|0005|0008，亿级 3，万级 0005，个级 0008。",
+   "id": "q_57fb86f0-552e-4a3c-a379-76701badaa14",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“向左转”的英语是？",
+   "a": [
+    "Go straight on.",
+    "Turn right.",
+    "Turn left."
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_09a13f4e-51d3-4c38-8c9e-267974f16f37",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "现在进行时的结构是 do / does + 动词原形。",
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "现在进行时＝be（am/is/are）＋动词 ing，如 She is reading.",
+   "id": "q_7954ef39-e563-4dbd-9d3a-e6b4167f8917",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“不教胡马度阴山”中“教”的读音是（ ）。",
+   "a": [
+    "jiāo",
+    "jiào",
+    "jiáo"
+   ],
+   "k": 1,
+   "difficulty": 4,
+   "tip": "这里的“教”是“让”的意思，读 jiào。",
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_60a530ab-61e0-4366-b1c0-bcb128f49622",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "边长是 1000 米的正方形土地，面积是 1 平方千米。",
+   "k": 0,
+   "difficulty": 3,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "1000×1000 = 1000000 平方米 = 1 平方千米。",
+   "id": "q_0950a11e-5de9-4ac8-86f5-be86d381f154",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "做事情时，能同时做的事情也要一件一件做，才节省时间。",
+   "k": 1,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "能同时做的事情同时做才能节省时间，这是“优化”的基本思路。",
+   "id": "q_6172de55-82dc-4923-b13d-5ef830d1f622",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "一个数除以 30，商是 8，余数是 12，这个数是（ ）。",
+   "a": [
+    "240",
+    "262",
+    "252"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "tip": "30 × 8 + 12 = 252。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_6da4bebc-d5cc-47e1-b96c-0b12e678e5e6",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“山崩地裂”形容的是？",
+   "a": [
+    "声音或变化极大",
+    "地面很平",
+    "山很小"
+   ],
+   "k": 0,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_9ae911ef-876b-4ee0-90f4-7aa5827a4943",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "12 × 300 = ？",
+   "a": [
+    "360",
+    "36000",
+    "3600"
+   ],
+   "k": 2,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_ed339ac3-49fa-45e3-9804-5af309243727",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "multiple",
+   "subject": "语文",
+   "difficulty": 4,
+   "level": "四年级上册",
+   "a": [
+    "不识庐山真面目",
+    "只缘身在此山中",
+    "横看成岭侧成峰",
+    "远近高低各不同"
+   ],
+   "q": "《题西林壁》中蕴含道理的诗句是（ ）相关表述正确的有哪些？（ ）",
+   "tip": "后两句说明'当局者迷，旁观者清'的道理。",
+   "id": "q_953ccd59-1350-44c3-8030-b3b625b17aa1",
+   "correctIndices": [
+    0,
+    1
+   ],
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "梅兰芳是我国著名的（ ）表演艺术家。",
+   "a": [
+    "黄梅戏",
+    "京剧",
+    "越剧"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_24cb65b8-bd41-4acf-9b15-58eef7ff0e71",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "钟面上 3 时 30 分，时针和分针所成的较小角是（ ）。",
+   "a": [
+    "75°",
+    "90°",
+    "105°"
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "3:30 时，分针指向 6（180°），时针走过 3 点半格即 105°，180°－105°＝75°。",
+   "id": "q_9cff871f-d667-4d87-a2a0-1520655778db",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“惹怒”的“惹”读音是（ ）。",
+   "a": [
+    "ruò",
+    "rě",
+    "rè"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_aed0c7ac-7ff7-4a04-a782-366165f31246",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "把两个直角拼在一起，组成的角是？",
+   "a": [
+    "钝角",
+    "周角",
+    "平角"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_cb19c722-d0d9-4b2b-ad23-1666474eeebc",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "一个直角梯形中，较小的一个角是 55°，那么最大的角是（ ）。",
+   "a": [
+    "145°",
+    "135°",
+    "125°"
+   ],
+   "k": 2,
+   "difficulty": 4,
+   "subject": "数学",
+   "level": "四年级上册",
+   "tip": "直角梯形有两个直角，四角和 360°，360°－90°×2－55°＝125°。",
+   "id": "q_acc7ae95-8d93-41a7-a1e4-1a4907114f4a",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "语文",
+   "difficulty": 2,
+   "q": "“他跑得比兔子还快”是比喻句。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 1,
+   "tip": "这是夸张（夸大），不是比喻，句中没有本体和喻体的类比。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_72cdf529-6082-4c3a-bcd4-a38a6542983c",
+   "level": ""
+  },
+  {
+   "type": "text",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [],
+   "k": 0,
+   "answers": [
+    "100"
+   ],
+   "q": "1 平方千米 = （ ）公顷。",
+   "tip": "1平方千米=100公顷。",
+   "id": "q_2e3deeb7-a7b9-452d-8a67-28d47db38ca3",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 2,
+   "q": "一块农田面积 3 公顷，合（ ）平方米。",
+   "a": [
+    "300000",
+    "30",
+    "30000",
+    "3000"
+   ],
+   "k": 2,
+   "tip": "3×10000=30000平方米。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_b1d177dc-a297-4eb6-986e-2de61946a0f6",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "下面哪个数读作“三十万零五”？",
+   "a": [
+    "300005",
+    "3000005",
+    "30005"
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "tip": "300005 万级是 30，个级是 0005，读作三十万零五。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_118c5d72-348e-4c5d-b676-bad9bbbb0743",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“一水护田将绿绕”的下一句是（ ）。",
+   "a": [
+    "两山排闼送青来",
+    "千里莺啼绿映红",
+    "万紫千红总是春"
+   ],
+   "k": 0,
+   "difficulty": 4,
+   "subject": "语文",
+   "level": "四年级上册",
+   "tip": "出自王安石《书湖阴先生壁》，“闼”指小门。",
+   "id": "q_14ca400e-b6a9-48b9-a1c1-efd21dbd6551",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "320",
+    "250",
+    "275",
+    "300"
+   ],
+   "k": 3,
+   "q": "学校买了 12 盒粉笔，每盒 25 支，一共买了（ ）支。",
+   "tip": "12×25=300。",
+   "id": "q_83a48c32-23ce-4b41-ade0-ea9da605d0f8",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "《王戎不取道旁李》中，王戎当时（ ）岁。",
+   "a": [
+    "七",
+    "五",
+    "十"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_c6d4c40e-0978-4d07-a7b3-31136d16ce24",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "估算 302 × 19，结果最接近？",
+   "a": [
+    "60000",
+    "6000",
+    "600"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "tip": "约等于 300×20=6000。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_858c3b2a-8ec6-42e8-9208-d22119009885",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "400 公顷 = 多少平方千米？",
+   "a": [
+    "0.4 平方千米",
+    "40 平方千米",
+    "4 平方千米"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_5a62d21e-6e6a-4f55-89d3-9963f0098f8d",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“邮局”的英语是（ ）。",
+   "a": [
+    "police office",
+    "post office",
+    "post shop"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "post office 是邮局，两个词中间有空格。",
+   "id": "q_daa103e9-8bc0-4ecd-91a4-779f1a40fef1",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“若有所思”中“若”的意思是（ ）。",
+   "a": [
+    "如果",
+    "你的",
+    "好像"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_bf684ab9-3319-46f2-b907-aca9c5a02420",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "hospital 的意思是？",
+   "a": [
+    "商店",
+    "医院",
+    "宾馆"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_b61bf513-2260-4a12-9fcd-dbdf8441bf87",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "一个数的最高位是千万位，这个数是七位数。",
+   "k": 1,
+   "difficulty": 2,
+   "tip": "千万位是第八位，最高位是千万位说明这个数共有八位，是八位数。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_40c25077-b7e1-456d-bd90-67df4db2ed8d",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "下面词语搭配恰当的是？",
+   "a": [
+    "宽阔的雷声",
+    "宽阔的钱塘江",
+    "宽阔的香味"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_39f7f02a-d298-4fc1-8edc-ef74a78163f9",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "《麻雀》里“一种强大的力量”指的是（ ）。",
+   "a": [
+    "身体的力气",
+    "母爱",
+    "猎狗的凶猛"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_6439d933-ed6d-4acb-9722-5815a0f4ad38",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "text",
+   "subject": "语文",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [],
+   "k": 0,
+   "answers": [
+    "此山"
+   ],
+   "q": "“不识庐山真面目，只缘身在（ ）中。”",
+   "tip": "出自苏轼《题西林壁》。",
+   "id": "q_ccc0afb5-f2b0-4d8a-b425-94e0db638c5f",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "text",
+   "subject": "英语",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [],
+   "k": 0,
+   "answers": [
+    "原形"
+   ],
+   "q": "can 后面的动词要用（ ）形式。",
+   "tip": "如can swim，不用swims。",
+   "id": "q_9822247a-88a1-4d61-b02a-3ecfdde89ef9",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "甲、乙、丙三人接水分别需要 1、3、5 分钟。按用时从短到长排列，三人等候时间总和是（ ）分钟。",
+   "a": [
+    "12",
+    "14",
+    "9"
+   ],
+   "k": 1,
+   "difficulty": 5,
+   "tip": "1 + (1+3) + (1+3+5) = 1 + 4 + 9 = 14 分钟。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_807787c8-8f53-450e-9456-af78e8d82fb1",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "锐角",
+    "直角",
+    "平角",
+    "钝角"
+   ],
+   "k": 1,
+   "q": "钟面上 3 时整，时针和分针成（ ）。",
+   "tip": "3时整成90°直角。",
+   "id": "q_b0406e4a-1e33-4954-87b2-f4039c26f01a",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "“即”和“既”的区别是（ ）。",
+   "a": [
+    "意思完全一样",
+    "读音完全相同",
+    "“即”读 jí，常表假设；“既”读 jì，常表已经"
+   ],
+   "k": 2,
+   "difficulty": 4,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_85f7809d-4adb-413d-bb86-0f8832a8b2ec",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "train 的意思是？",
+   "a": [
+    "汽车",
+    "火车",
+    "飞机"
+   ],
+   "k": 1,
+   "difficulty": 1,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_888af7d4-efc3-47b5-ac08-f012f2d72ad2",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "subject": "数学",
+   "difficulty": 2,
+   "q": "单价 × 数量 = 总价。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "tip": "这是基本的数量关系。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_180cfb9e-b96b-47cd-93e0-ca6edd3d75bd",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "“无可奈何”的意思是（ ）。",
+   "a": [
+    "非常生气",
+    "十分着急",
+    "一点儿办法也没有，只能这样"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_822ef244-098f-4cc7-802a-44632fcd3d1d",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "— What are you going to do? — I'm going to ____.（放风筝）",
+   "a": [
+    "flying a kite",
+    "fly a kite",
+    "flies a kite"
+   ],
+   "k": 1,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "be going to + 动词原形，fly a kite 是放风筝。",
+   "id": "q_120b7e2f-997b-4938-9982-999cde4854e8",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "— Is it new? — No, it ____.",
+   "a": [
+    "isn't",
+    "is",
+    "aren't"
+   ],
+   "k": 0,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "Is it...? 的否定回答是 No, it isn't.",
+   "id": "q_70a96675-25c7-4773-9286-a6b49498b707",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“空隙”的“空”读音是？",
+   "a": [
+    "kōng",
+    "kòng",
+    "kǒng"
+   ],
+   "k": 1,
+   "difficulty": 4,
+   "tip": "表示空出来的地方，读 kòng。",
+   "subject": "语文",
+   "level": "四年级上册",
+   "id": "q_b81341a7-7d70-43e1-a5b6-1399d498ab0d",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "“车站在哪里？”用英语问是？",
+   "a": [
+    "What's the station?",
+    "Where's the station?",
+    "Who's at the station?"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_6590f8d4-6cc7-4289-95ac-301a47cbb922",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "Can you run fast? — Yes, I ____.",
+   "a": [
+    "do",
+    "am",
+    "can"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_2b298320-4e02-4df5-b6ad-203159bbbd90",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 4,
+   "level": "四年级上册",
+   "a": [
+    "4",
+    "6",
+    "3",
+    "2"
+   ],
+   "k": 2,
+   "q": "平底锅每次最多煎 2 个鸡蛋，每面 1 分钟。煎 3 个鸡蛋最少要（ ）分钟。",
+   "tip": "类似烙饼问题，交替煎共3分钟。",
+   "id": "q_43ac459b-6f81-49df-8236-58875e90d9e0",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "钟面上 4 时整，时针和分针所成的角是多少度？",
+   "a": [
+    "90°",
+    "120°",
+    "150°"
+   ],
+   "k": 1,
+   "difficulty": 4,
+   "tip": "相隔 4 大格，4×30°=120°。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_02412ad8-9ccb-46f5-8116-244d075b03db",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 3,
+   "level": "四年级上册",
+   "a": [
+    "300",
+    "273",
+    "319",
+    "323"
+   ],
+   "k": 3,
+   "q": "一个数除以 50，商是 6，余数是 23，这个数是（ ）。",
+   "tip": "被除数=商×除数+余数=6×50+23=323。",
+   "id": "q_ccad2032-be19-479c-b387-d1e9a5206ced",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "“你打算去哪里？”用英语怎么说？",
+   "a": [
+    "Where do you go?",
+    "Where did you go?",
+    "Where are you going?"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "id": "q_48e8a326-dd8c-4ca6-9c2b-5e7f8426c1c7",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "Big Ben is in ____.",
+   "a": [
+    "Paris",
+    "London",
+    "New York"
+   ],
+   "k": 1,
+   "difficulty": 2,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "大本钟在英国伦敦。",
+   "id": "q_d6bbd9ad-7fe8-41c2-8092-87bc00649a01",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [
+    "5003008",
+    "50030008",
+    "50300008",
+    "53000008"
+   ],
+   "k": 1,
+   "q": "由 5 个千万、3 个万和 8 个一组成的数是（ ）。",
+   "tip": "5个千万=50000000，3个万=30000，8个一=8。",
+   "id": "q_04721cf7-afe7-4751-b86c-92221a29661f",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "速度的单位是“千米/时”，表示的是？",
+   "a": [
+    "一共行的路程",
+    "行 1 千米用的时间",
+    "每小时行的路程"
+   ],
+   "k": 2,
+   "difficulty": 2,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_2f8c3ac7-2b4b-42a5-906f-e4a89e3ea2eb",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "text",
+   "subject": "英语",
+   "difficulty": 2,
+   "level": "四年级上册",
+   "a": [],
+   "k": 0,
+   "answers": [
+    "bread"
+   ],
+   "q": "“面包”的英语单词是（ ）。",
+   "tip": "bread，注意和break区分。",
+   "id": "q_beabe8cd-bb80-4451-85e7-4048052ab8bb",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN"
+  },
+  {
+   "type": "single",
+   "q": "125 × 24 = ？",
+   "a": [
+    "300",
+    "30000",
+    "3000"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "tip": "125×8=1000，24=8×3，所以 1000×3=3000。",
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_34524d44-518d-4025-8d65-aed64e0bb1c3",
+   "bank": "默认题库"
+  },
+  {
+   "type": "boolean",
+   "q": "can 没有人称变化，任何人称后面都用 can。",
+   "k": 0,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "can 是情态动词，I/you/he/she 后面都用 can。",
+   "id": "q_c5392fb4-1102-4d95-b385-2f360ab31889",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "subject": "数学",
+   "difficulty": 3,
+   "q": "用 1 格表示 5 个单位的条形统计图，20 个单位要画（ ）格。",
+   "a": [
+    "5",
+    "15",
+    "4",
+    "25"
+   ],
+   "k": 2,
+   "tip": "20÷5=4格。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_87a5b684-1b71-4754-abe4-b718b14632f3",
+   "level": ""
+  },
+  {
+   "type": "boolean",
+   "subject": "语文",
+   "difficulty": 2,
+   "q": "“笼罩”的意思是像笼子一样罩在上面。",
+   "a": [
+    "正确",
+    "错误"
+   ],
+   "k": 0,
+   "tip": "笼罩就是像笼子似的罩住。",
+   "bank": "默认题库",
+   "listen": "",
+   "language": "zh-CN",
+   "id": "q_da2f3c10-f34d-4b2d-b44b-aa834866f104",
+   "level": ""
+  },
+  {
+   "type": "single",
+   "q": "一间教室的面积大约是 60 什么单位？",
+   "a": [
+    "平方米",
+    "平方分米",
+    "公顷"
+   ],
+   "k": 0,
+   "difficulty": 1,
+   "subject": "数学",
+   "level": "四年级上册",
+   "id": "q_93e2cfab-28fe-475d-90f2-d0943229db57",
+   "tip": "",
+   "bank": "默认题库"
+  },
+  {
+   "type": "single",
+   "q": "What do you do at Christmas? 的意思是（ ）。",
+   "a": [
+    "圣诞节是什么时候？",
+    "你喜欢圣诞节吗？",
+    "圣诞节你做什么？"
+   ],
+   "k": 2,
+   "difficulty": 3,
+   "subject": "英语",
+   "level": "四年级上册",
+   "tip": "at Christmas 表示在圣诞节期间，问的是做什么。",
+   "id": "q_568279c0-d1b9-4fa6-8d03-b0c92832f43d",
+   "bank": "默认题库"
+  }
+ ]
+}
